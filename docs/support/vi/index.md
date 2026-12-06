@@ -1,6 +1,6 @@
 # Milli Hỗ trợ
 
-**Cập nhật lần cuối:** Ngày 3 tháng 10 năm 2026
+**Cập nhật lần cuối:** Ngày 6 tháng 12 năm 2026
 
 Milli là công cụ theo dõi tài chính cá nhân ngoại tuyến, riêng tư dành cho iPhone và Apple Watch.
 
@@ -45,7 +45,10 @@ Việc mua hàng được Apple xử lý hoàn toàn, vì vậy chúng tôi khô
 
 ### Dữ liệu tài chính của tôi có được bảo mật không?
 
-Đúng. Milli không có máy chủ, không có phân tích, không có quảng cáo và không có SDK của bên thứ ba. Dữ liệu của bạn vẫn còn trên thiết bị của bạn và — chỉ khi bạn bật đồng bộ hóa iCloud — trong tài khoản iCloud riêng tư của bạn mà chúng tôi không thể truy cập. Xem [Chính sách quyền riêng tư](../../privacy/vi/) để biết đầy đủ chi tiết.
+Đúng. Milli không có máy chủ, không có phân tích, không có quảng cáo và không có SDK của bên thứ ba. Dữ liệu của bạn vẫn còn trên thiết bị của bạn và — chỉ khi bạn bật đồng bộ hóa iCloud — trong tài khoản iCloud riêng tư của bạn mà chúng tôi không thể truy cập.
+Điều duy nhất Milli hỏi internet là liệu có phiên bản mới hơn trên App Store hay
+không, và việc kiểm tra đó không chứa bất kỳ dữ liệu nào của bạn. Xem
+[Chính sách quyền riêng tư](../../privacy/vi/) để biết đầy đủ chi tiết.
 
 ### Smart Chat hoạt động như thế nào?
 
@@ -54,6 +57,40 @@ Smart Chat cho phép bạn ghi lại một giao dịch bằng cách nhập nó t
 ### Milli đã phân loại một ghi chú vào sai danh mục
 
 Nhấn vào tin nhắn và chọn đúng danh mục. Milli ghi nhớ lựa chọn của bạn và phân loại từ đó theo cùng cách vào lần sau, nên một lỗi nhất thời sẽ không tồn tại mãi. Bạn có thể xem lại các từ mà Milli đã học và xóa bất kỳ từ nào trong phần cài đặt của ứng dụng.
+
+### Làm cách nào để thay đổi số tiền của một lần thanh toán định kỳ?
+
+Đôi khi hóa đơn đến cao hơn hoặc thấp hơn bình thường một chút. Mở trang
+**Định kỳ**, chọn **Đã trả** trong lịch thanh toán, rồi nhấn vào khoản thanh toán.
+Nhấn vào lần thu tiền bạn muốn thay đổi, nhập số tiền bạn thực sự đã trả và lưu
+lại.
+
+Chỉ lần thu tiền đó thay đổi. Khoản thanh toán định kỳ vẫn giữ số tiền thông thường
+cho các lần thu tiền sau này, và tổng trên trang sử dụng số tiền bạn đã nhập. Biểu
+tượng bút chì đánh dấu mọi lần thu tiền bạn đã điều chỉnh.
+
+### Cài đặt báo có phiên bản mới
+
+Milli kiểm tra App Store mỗi ngày một lần để tìm phiên bản mới hơn. Khi có, một chấm
+nhỏ xuất hiện trên nút cài đặt, và cài đặt hiển thị một biểu ngữ ghi
+"Đã có phiên bản …" cùng nút **Cập nhật** mở App Store. Chấm sẽ biến mất sau khi
+bạn mở cài đặt, và bạn có thể đóng biểu ngữ bằng dấu × của nó; dòng tương tự vẫn
+còn trong thông tin phiên bản ở cuối phần cài đặt. Tất cả sẽ tự biến mất khi bạn
+cài đặt bản cập nhật.
+
+Việc kiểm tra không gửi gì ngoài ID App Store của chính Milli — không có dữ liệu
+nào của bạn.
+
+### Tôi nhận được thông báo nhắc tôi mở Milli
+
+Nếu thông báo của Milli đang bật, ứng dụng sẽ gửi một lời nhắc nhẹ nhàng khi bạn
+chưa mở ứng dụng trong ba ngày, và một lời nhắc nữa sau bảy ngày, để ghi chép của
+bạn không bị tụt lại. Mở Milli sẽ đặt lại cả hai, nên nếu dùng thường xuyên, bạn sẽ
+không bao giờ thấy chúng. Chúng không bao giờ hiển thị số tiền hay số dư.
+
+Để dừng chúng, hãy tắt thông báo cho Milli trong **Cài đặt → Thông báo → Milli**
+trên iPhone của bạn. Thao tác này cũng dừng lời nhắc cho các khoản thanh toán định
+kỳ.
 
 ### Dữ liệu của tôi không được đồng bộ hóa giữa các thiết bị
 
@@ -80,7 +117,7 @@ Mở cài đặt của ứng dụng và tắt khóa ứng dụng trong phần b�
 
 ### Tỷ giá hối đoái có vẻ sai
 
-Milli không tìm nạp tỷ lệ trực tiếp - theo thiết kế, nó không thực hiện bất kỳ yêu cầu mạng nào. Tỷ giá hối đoái là tỷ giá bạn tự nhập nên bạn có thể cập nhật chúng trong cài đặt bất cứ khi nào bạn muốn.
+Milli không tìm nạp tỷ lệ trực tiếp - theo thiết kế, dữ liệu tài chính của bạn không bao giờ đi qua mạng. Tỷ giá hối đoái là tỷ giá bạn tự nhập nên bạn có thể cập nhật chúng trong cài đặt bất cứ khi nào bạn muốn.
 
 ### Tôi tìm thấy lỗi / Tôi có yêu cầu về tính năng
 

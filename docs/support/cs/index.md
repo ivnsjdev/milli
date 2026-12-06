@@ -1,6 +1,6 @@
 # Podpora Milli
 
-**Poslední aktualizace:** 3. října 2026
+**Poslední aktualizace:** 6. prosince 2026
 
 Milli je soukromá aplikace pro sledování osobních financí bez připojení, pro
 iPhone a Apple Watch.
@@ -53,8 +53,10 @@ Požádejte o něj na [reportaproblem.apple.com](https://reportaproblem.apple.co
 
 Ano. Milli nemá server, analytiku, reklamy ani SDK třetích stran. Vaše data
 zůstávají ve vašem zařízení a — pouze pokud zapnete synchronizaci s iCloud — ve
-vašem vlastním soukromém účtu iCloud, ke kterému nemáme přístup. Podrobnosti
-najdete v [zásadách ochrany osobních údajů](../../privacy/cs/).
+vašem vlastním soukromém účtu iCloud, ke kterému nemáme přístup. Jediné, na co
+se Milli internetu ptá, je, zda je v App Store novější verze, a tato kontrola
+neobsahuje žádná vaše data. Podrobnosti najdete v
+[zásadách ochrany osobních údajů](../../privacy/cs/).
 
 ### Jak Smart Chat funguje?
 
@@ -70,6 +72,39 @@ Klepněte na zprávu a vyberte správnou kategorii. Milli si vaši volbu zapamat
 a příště zařadí toto slovo stejně, takže jednorázová chyba nezůstane. Slova,
 která se Milli naučilo, si můžete prohlédnout a kterékoli z nich odstranit
 v nastavení aplikace.
+
+### Jak změním částku jedné opakované platby?
+
+Někdy přijde účet o něco vyšší nebo nižší než obvykle. Otevřete stránku
+**Pravidelné**, v rozpisu plateb zvolte **Zaplaceno** a klepněte na platbu.
+Klepněte na úhradu, kterou chcete změnit, zadejte částku, kterou jste skutečně
+zaplatili, a uložte ji.
+
+Změní se pouze tato jedna úhrada. Opakovaná platba si pro budoucí úhrady ponechá
+svou obvyklou částku a součty na stránce použijí částku, kterou jste zadali.
+Ikona tužky označuje každou úhradu, kterou jste upravili.
+
+### Nastavení hlásí, že je k dispozici nová verze
+
+Milli jednou denně kontroluje, zda je v App Store novější verze. Pokud ano,
+na tlačítku nastavení se objeví malá tečka a nastavení zobrazí banner s textem
+„K dispozici je verze …“ a tlačítkem **Aktualizovat**, které otevře App Store.
+Tečka zmizí, jakmile nastavení otevřete, a banner můžete zavřít jeho ×; stejný
+řádek zůstane v informacích o verzi v dolní části nastavení. Vše zmizí samo,
+jakmile nainstalujete aktualizaci.
+
+Kontrola neodesílá nic kromě vlastního identifikátoru Milli v App Store — žádná
+vaše data.
+
+### Přišlo mi oznámení s výzvou k otevření Milli
+
+Pokud máte oznámení Milli zapnutá, pošle vám nenápadné připomenutí, když jste
+aplikaci tři dny neotevřeli, a další po sedmi, aby vaše záznamy nezaostávaly.
+Otevření Milli obě vynuluje, takže při pravidelném používání je nikdy neuvidíte.
+Nikdy nezobrazují částky ani zůstatky.
+
+Chcete-li je zastavit, vypněte oznámení pro Milli v **Nastavení → Oznámení →
+Milli** na svém iPhonu. Tím se zastaví i připomenutí opakovaných plateb.
 
 ### Má data se nesynchronizují mezi zařízeními
 
@@ -102,9 +137,9 @@ provedením změny budete jednou požádáni o ověření.
 
 ### Směnné kurzy vypadají nesprávně
 
-Milli nezískává směnné kurzy v reálném čase — záměrně neprovádí žádné síťové
-požadavky. Směnné kurzy jsou ty, které zadáte sami, takže je můžete kdykoli
-aktualizovat v nastavení.
+Milli nezískává směnné kurzy v reálném čase — vaše finanční údaje se záměrně
+nikdy nepřenášejí po síti. Směnné kurzy jsou ty, které zadáte sami, takže je
+můžete kdykoli aktualizovat v nastavení.
 
 ### Našel jsem chybu / mám požadavek na funkci
 

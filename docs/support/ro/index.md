@@ -1,6 +1,6 @@
 # Suport Milli
 
-**Ultima actualizare:** 3 octombrie 2026
+**Ultima actualizare:** 6 decembrie 2026
 
 Milli este o aplicație privată, offline-first, de urmărire a finanțelor
 personale pentru iPhone și Apple Watch.
@@ -59,7 +59,9 @@ rambursări noi înșine. Solicită una la
 Da. Milli nu are server, nicio analiză, nicio reclamă și niciun SDK de la
 terți. Datele tale rămân pe dispozitivul tău și — doar dacă activezi
 sincronizarea cu iCloud — în propriul tău cont privat de iCloud, la care nu
-putem avea acces. Consultă
+putem avea acces. Singura întrebare pe care Milli o pune internetului este dacă
+există o versiune mai nouă în App Store, iar această verificare nu transportă
+niciuna dintre datele tale. Consultă
 [Politica de confidențialitate](../../privacy/ro/) pentru detalii complete.
 
 ### Cum funcționează Smart Chat?
@@ -77,6 +79,43 @@ Atinge mesajul și alege categoria corectă. Milli îți reține alegerea și
 încadrează acel cuvânt la fel data viitoare, așa că o greșeală izolată nu rămâne.
 Poți consulta cuvintele pe care Milli le-a învățat și poți elimina oricare dintre
 ele, în setările aplicației.
+
+### Cum modific suma unei singure plăți recurente?
+
+Uneori o factură vine puțin mai mare sau mai mică decât de obicei. Deschide
+pagina **Recurent**, alege **Plătite** în programul plăților și atinge plata.
+Atinge debitarea pe care vrei să o modifici, introdu suma pe care ai plătit-o de
+fapt și salvează.
+
+Se modifică doar acea debitare. Plata recurentă își păstrează suma obișnuită
+pentru debitările viitoare, iar totalurile paginii folosesc suma introdusă de
+tine. O iconiță în formă de creion marchează fiecare debitare pe care ai
+ajustat-o.
+
+### Setările spun că este disponibilă o versiune nouă
+
+Milli verifică o dată pe zi dacă în App Store există o versiune mai nouă. Când
+există, pe butonul de setări apare un mic punct, iar setările afișează un banner
+cu textul „Versiunea … este disponibilă” și un buton **Actualizează** care
+deschide App Store. Punctul dispare după ce ai deschis setările, iar bannerul îl
+poți închide cu ×; același rând rămâne în informațiile despre versiune din
+partea de jos a setărilor. Toate acestea dispar de la sine după ce instalezi
+actualizarea.
+
+Verificarea nu trimite nimic în afară de ID-ul App Store al aplicației Milli —
+niciuna dintre datele tale.
+
+### Am primit o notificare care îmi cere să deschid Milli
+
+Dacă notificările Milli sunt activate, aplicația trimite un memento discret când
+nu ai deschis-o de trei zile și încă unul după șapte, ca evidențele tale să nu
+rămână în urmă. Deschiderea Milli le resetează pe amândouă, așa că, dacă o
+folosești regulat, nu le vezi niciodată. Ele nu afișează niciodată sume sau
+solduri.
+
+Pentru a le opri, dezactivează notificările pentru Milli din **Setări →
+Notificări → Milli** pe iPhone-ul tău. Astfel se opresc și mementourile pentru
+plățile recurente.
 
 ### Datele mele nu se sincronizează între dispozitive
 
@@ -111,8 +150,9 @@ modificarea să intre în vigoare.
 
 ### Cursurile de schimb par greșite
 
-Milli nu preia cursuri de schimb în timp real — prin design, nu face nicio
-solicitare de rețea. Cursurile de schimb sunt cele pe care le introduci tu
+Milli nu preia cursuri de schimb în timp real — prin design, datele tale
+financiare nu trec niciodată prin rețea. Cursurile de schimb sunt cele pe care
+le introduci tu
 însuți, așa că le poți actualiza din setări oricând dorești.
 
 ### Am găsit o eroare / am o sugestie de funcție

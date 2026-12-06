@@ -1,11 +1,11 @@
 # Milli için Gizlilik Politikası
 
 **Yürürlük tarihi:** 1 Ağustos 2026
-**Son güncelleme:** 3 Ekim 2026
+**Son güncelleme:** 6 Aralık 2026
 
 ## Kısaca
 
-Milli verilerinizi toplamaz. Milli sunucusu, analiz, reklam, takip veya üçüncü taraf SDK'ları yoktur. Girdiğiniz her şey cihazınızda kalır ve — yalnızca iCloud senkronizasyonunu açarsanız — bizim erişemediğimiz kendi özel iCloud hesabınızda saklanır.
+Milli verilerinizi toplamaz. Milli sunucusu, analiz, reklam, takip veya üçüncü taraf SDK'ları yoktur. Girdiğiniz her şey cihazınızda kalır ve — yalnızca iCloud senkronizasyonunu açarsanız — bizim erişemediğimiz kendi özel iCloud hesabınızda saklanır. Milli'nin kendi başına yaptığı tek ağ isteği, uygulamanın daha yeni bir sürümü için Apple'ın App Store'unda yapılan bir kontroldür ve bu istek verilerinizin hiçbirini taşımaz.
 
 ## Biz kimiz
 
@@ -28,8 +28,9 @@ Milli kişisel bir finans uygulamasıdır. Girdiğiniz bilgiler cihazınızda ye
 | Uygulama ayarları ve tercihleri | Cihazınızda | Hayır |
 | Milli'nin sohbet düzeltmelerinizden öğrendiği kelimeler | Cihazınızda | Hayır |
 | Apple Watch'ta girdiğiniz işlemler | Apple Watch'ınızda, ardından iPhone'unuzda | Hayır |
+| App Store'un bildirdiği en son Milli sürümü | Cihazınızda | Hayır |
 
-Bunların hiçbirini toplamayız, iletmeyiz, satmayız, kiralamayız veya paylaşmayız; çünkü uygulamanın bunları herhangi bir yere gönderme kapasitesi yoktur. Milli, bizim veya herhangi bir üçüncü tarafın işlettiği hiçbir sunucuya ağ isteği göndermez.
+Bunların hiçbirini toplamayız, iletmeyiz, satmayız, kiralamayız veya paylaşmayız; çünkü uygulamanın bunları herhangi bir yere gönderme kapasitesi yoktur. Milli, bizim işlettiğimiz hiçbir sunucuya ağ isteği göndermez. Yaptığı tek istek — aşağıda açıklanan güncelleme kontrolü — Apple'a gider ve verilerinizin hiçbirini içermez.
 
 ## Smart Chat ve cihaz üzerindeki zeka
 
@@ -38,6 +39,14 @@ Milli'nin **Smart Chat**'i, bir işlemi düz bir dille yazarak kaydetmenizi sağ
 Bütün bunlar **cihazınızda** gerçekleşir. Milli, Apple'ın cihaz üzerindeki zekasını ve iOS'a yerleşik cihaz üzerindeki metin özelliklerini kullanır; bunlar kullanılamadığında yedek olarak basit, kural tabanlı bir okuyucu devreye girer. Bir yapay zeka sunucusu yoktur: mesajınız cihazda okunur ve asla bize ya da herhangi bir üçüncü tarafa gönderilmez.
 
 Bir not için kategoriyi seçtiğinizde veya düzelttiğinizde, Milli o kelimeyi hatırlar, böylece aynı not bir sonraki sefere kendini aynı şekilde dosyalar. Öğrenilen bu kelime-kategori ilişkileri yalnızca cihazınızda, verilerinizin geri kalanının yanında saklanır ve asla iletilmez. Bunları uygulamada gözden geçirebilir ve herhangi birini kaldırabilirsiniz. Milli, yazdıklarınızı veya girdiğiniz başka hiçbir şeyi herhangi bir makine öğrenimi modelini eğitmek için kullanmaz.
+
+## Güncellemeleri kontrol etme
+
+Milli'yi açtığınızda uygulama, günde en fazla bir kez, Apple'ın herkese açık App Store arama hizmetine (`itunes.apple.com`) Milli'nin şu anda hangi sürümünün mevcut olduğunu sorar. İstek yalnızca Milli'nin kendi App Store kimliğini içerir — hesap, cihaz tanımlayıcısı veya girdiğiniz herhangi bir şey içermez. Apple'ın yanıtı bir sürüm numarasıdır.
+
+Bu sürüm kullandığınız sürümden daha yeniyse, Milli'nin ayarları App Store'a giden bir bağlantıyla birlikte "… sürümü mevcut" ifadesini gösterir ve siz ayarları açana kadar ayarlar düğmesinde küçük bir nokta belirir. Milli, kendisine bildirilen sürüm numarasını ve son kontrolün tarihini yalnızca cihazınızda saklar.
+
+İnternete yapılan her bağlantı gibi bu istek de Apple'a cihazınızın ağ adresinden ulaşır ve Apple onu [Apple Privacy Policy](https://www.apple.com/legal/privacy/) kapsamında işler. İstek veya yanıtı hakkında hiçbir şey bize gönderilmez. Cihazınız çevrimdışıysa kontrol yalnızca gerçekleşmez ve daha sonra yeniden denenir; uygulamanın geri kalanı bundan etkilenmez.
 
 ## iCloud senkronizasyonu (isteğe bağlı)
 
@@ -76,6 +85,8 @@ Milli, kamera veya fotoğraf kitaplığı erişimini yalnızca profil resmi ayar
 ## Bildirimler
 
 Yinelenen ödemeler için hatırlatıcıları etkinleştirirseniz Milli, cihazınızda **yerel bildirimler** planlar. Bunlar cihaz üzerinde iOS tarafından oluşturulur. Herhangi bir push sunucusu devreye girmez ve hatırlatıcı içeriği cihazınızdan çıkmaz.
+
+Bildirimlere izin verildikten sonra Milli, kayıtlarınızı güncel tutmanıza yardımcı olmak için iki nazik hatırlatıcı daha planlar: biri uygulamayı üç gündür açmadıysanız, diğeri yedi gün sonra. Milli'yi açmak ikisini de sıfırlar, bu yüzden uygulamayı düzenli kullanıyorsanız bunları hiç görmezsiniz. Bunlar da cihazınızda planlanan yerel bildirimlerdir ve bildirimler kilit ekranınızda görünebildiği için tutar, bakiye veya başka hiçbir finansal ayrıntı içermezler. Milli, yalnızca bu hatırlatıcılar için asla bildirim izni istemez. Milli'nin tüm bildirimlerini istediğiniz zaman cihazınızda **Ayarlar → Bildirimler → Milli** bölümünden kapatabilirsiniz.
 
 ## Satın Alımlar
 

@@ -1,6 +1,6 @@
 # Milli Ondersteuning
 
-**Laatst bijgewerkt:** 3 oktober 2026
+**Laatst bijgewerkt:** 6 december 2026
 
 Milli is een privé, offline-first app voor persoonlijke financiën voor iPhone en Apple Watch.
 
@@ -44,7 +44,7 @@ Aankopen worden volledig door Apple afgehandeld, dus wij kunnen zelf geen terugb
 
 ### Zijn mijn financiële gegevens privé?
 
-Ja. Milli heeft geen server, geen analyse, geen advertenties en geen SDK's van derden. Uw gegevens blijven op uw apparaat, en — alleen als u iCloud-synchronisatie inschakelt — in uw eigen privé-iCloud-account, waar wij geen toegang toe hebben. Zie het [Privacybeleid](../../privacy/nl/) voor volledige details.
+Ja. Milli heeft geen server, geen analyse, geen advertenties en geen SDK's van derden. Uw gegevens blijven op uw apparaat, en — alleen als u iCloud-synchronisatie inschakelt — in uw eigen privé-iCloud-account, waar wij geen toegang toe hebben. Het enige wat Milli aan internet vraagt, is of er een nieuwere versie in de App Store staat, en die controle bevat geen van uw gegevens. Zie het [Privacybeleid](../../privacy/nl/) voor volledige details.
 
 ### Hoe werkt Smart Chat?
 
@@ -53,6 +53,24 @@ Met Smart Chat kunt u een transactie vastleggen door deze te typen zoals u het z
 ### Milli heeft een notitie onder de verkeerde categorie geplaatst
 
 Tik op het bericht en kies de juiste categorie. Milli onthoudt uw keuze en plaatst dat woord de volgende keer op dezelfde manier, zodat een eenmalige vergissing niet blijft hangen. U kunt de woorden die Milli heeft geleerd bekijken, en elk ervan verwijderen, in de instellingen van de app.
+
+### Hoe wijzig ik het bedrag van één terugkerende betaling?
+
+Soms valt een rekening iets hoger of lager uit dan normaal. Open de pagina **Terugkerend**, kies **Betaald** in het betalingsschema en tik op de betaling. Tik op de afschrijving die u wilt wijzigen, voer het bedrag in dat u werkelijk heeft betaald en sla op.
+
+Alleen die ene afschrijving verandert. De terugkerende betaling houdt haar gebruikelijke bedrag voor toekomstige afschrijvingen, en de totalen op de pagina gebruiken het bedrag dat u heeft ingevoerd. Een potloodpictogram markeert elke afschrijving die u heeft aangepast.
+
+### De instellingen melden dat er een nieuwe versie beschikbaar is
+
+Milli controleert één keer per dag of er een nieuwere versie in de App Store staat. Als die er is, verschijnt er een kleine stip op de instellingenknop, en tonen de instellingen een banner met de tekst "Versie … beschikbaar" en een knop **Bijwerken** die de App Store opent. De stip verdwijnt zodra u de instellingen heeft geopend, en u kunt de banner sluiten met het ×; dezelfde regel blijft staan in de versie-informatie onderaan de instellingen. Dit alles verdwijnt vanzelf zodra u de update installeert.
+
+De controle verstuurt niets anders dan Milli's eigen App Store-ID — geen van uw gegevens.
+
+### Ik kreeg een melding die me vraagt Milli te openen
+
+Als de meldingen van Milli zijn ingeschakeld, stuurt de app een subtiele herinnering wanneer u de app drie dagen niet heeft geopend, en nog een na zeven dagen, zodat uw administratie niet achterloopt. Het openen van Milli reset beide, dus bij regelmatig gebruik ziet u ze nooit. Ze tonen nooit bedragen of saldi.
+
+Om ze te stoppen, schakelt u de meldingen voor Milli uit via **Instellingen → Berichtgeving → Milli** op uw iPhone. Daarmee stoppen ook de herinneringen voor terugkerende betalingen.
 
 ### Mijn gegevens synchroniseren niet tussen apparaten
 
@@ -79,7 +97,7 @@ Open de instellingen van de app en schakel de app-vergrendeling uit in het bevei
 
 ### Wisselkoersen lijken niet te kloppen
 
-Milli haalt geen live koersen op — het doet met opzet helemaal geen netwerkverzoeken. De wisselkoersen zijn de koersen die u zelf invoert, dus u kunt ze bijwerken in de instellingen wanneer u maar wilt.
+Milli haalt geen live koersen op — uw financiële gegevens gaan met opzet nooit over het netwerk. De wisselkoersen zijn de koersen die u zelf invoert, dus u kunt ze bijwerken in de instellingen wanneer u maar wilt.
 
 ### Ik heb een bug gevonden / ik heb een verzoek voor een functie
 

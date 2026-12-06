@@ -1,6 +1,6 @@
 # Milli támogatás
 
-**Utolsó frissítés:** 2026. október 3
+**Utolsó frissítés:** 2026. december 6
 
 Az Milli egy privát, offline személyes pénzügy-követő az iPhone és Apple Watch számára.
 
@@ -45,7 +45,7 @@ A vásárlásokat teljes egészében az Apple bonyolítja le, így magunk nem tu
 
 ### A pénzügyi adataim privátak?
 
-Igen. Az Milli nem rendelkezik szerverrel, elemzésekkel, hirdetésekkel és harmadik féltől származó SDK-kkal. Adatai az eszközön maradnak, és – csak akkor, ha bekapcsolja az iCloud szinkronizálást – a saját privát iCloud fiókjában, amelyhez nem tudunk hozzáférni. A részletekért lásd az [Adatvédelmi szabályzatot](../../privacy/hu/).
+Igen. Az Milli nem rendelkezik szerverrel, elemzésekkel, hirdetésekkel és harmadik féltől származó SDK-kkal. Adatai az eszközön maradnak, és – csak akkor, ha bekapcsolja az iCloud szinkronizálást – a saját privát iCloud fiókjában, amelyhez nem tudunk hozzáférni. Milli egyetlen dolgot kérdez az internettől: van-e újabb verzió az App Store-ban, és ez az ellenőrzés az Ön egyetlen adatát sem tartalmazza. A részletekért lásd az [Adatvédelmi szabályzatot](../../privacy/hu/).
 
 ### Hogyan működik a Smart Chat?
 
@@ -54,6 +54,24 @@ A Smart Chat lehetővé teszi, hogy egy tranzakciót úgy rögzítsen, ahogyan m
 ### Milli rossz kategóriába sorolt egy jegyzetet
 
 Koppintson az üzenetre, és válassza ki a megfelelő kategóriát. Milli megjegyzi a választását, és legközelebb ugyanúgy sorolja be azt a szót, így egy egyszeri hiba nem marad meg. Az alkalmazás beállításaiban megtekintheti a Milli által megtanult szavakat, és bármelyiket eltávolíthatja.
+
+### Hogyan módosíthatom egyetlen ismétlődő fizetés összegét?
+
+Előfordul, hogy egy számla a szokásosnál kicsit magasabb vagy alacsonyabb. Nyissa meg az **Ismétlődő** oldalt, válassza a **Kifizetve** lehetőséget a fizetési ütemezésben, majd koppintson a fizetésre. Koppintson a módosítani kívánt terhelésre, adja meg a ténylegesen kifizetett összeget, és mentse.
+
+Csak az az egy terhelés változik meg. Az ismétlődő fizetés a jövőbeli terhelésekhez megtartja a szokásos összegét, az oldal végösszegei pedig az Ön által megadott összeget használják. Ceruza ikon jelöl minden olyan terhelést, amelyet módosított.
+
+### A beállítások szerint új verzió érhető el
+
+Milli naponta egyszer ellenőrzi, van-e újabb verzió az App Store-ban. Ha van, a beállítások gombján egy kis pont jelenik meg, a beállításokban pedig egy „Elérhető a(z) … verzió” feliratú sáv, egy **Frissítés** gombbal, amely megnyitja az App Store-t. A pont eltűnik, amint megnyitotta a beállításokat, a sávot pedig bezárhatja a × gombjával; ugyanez a sor továbbra is látható a beállítások alján, a verzióinformációk között. Mindez magától eltűnik, amint telepíti a frissítést.
+
+Az ellenőrzés Milli saját App Store-azonosítóján kívül semmit sem küld – az Ön adatai közül semmit.
+
+### Értesítést kaptam, amely arra kér, hogy nyissam meg a Milli alkalmazást
+
+Ha Milli értesítései be vannak kapcsolva, az alkalmazás kíméletes emlékeztetőt küld, ha három napja nem nyitotta meg, és egy újabbat hét nap után, hogy a nyilvántartása ne maradjon le. Milli megnyitása mindkettőt alaphelyzetbe állítja, így rendszeres használat mellett soha nem fogja látni őket. Soha nem jelenítenek meg összegeket vagy egyenlegeket.
+
+Ha le szeretné állítani őket, kapcsolja ki Milli értesítéseit az iPhone **Settings → Értesítések → Milli** menüpontjában. Ez az ismétlődő fizetések emlékeztetőit is leállítja.
 
 ### Az adataim nem szinkronizálódnak az eszközök között
 
@@ -80,7 +98,7 @@ Nyissa meg az alkalmazás beállításait, és kapcsolja ki az alkalmazás záro
 
 ### Rossznak tűnnek az árfolyamok
 
-Az Milli nem kér le élő díjakat – a tervezésből adódóan egyáltalán nem küld hálózati kéréseket. Az árfolyamokat saját maga adja meg, így bármikor módosíthatja azokat a beállításokban.
+Az Milli nem kér le élő díjakat – a tervezésből adódóan az Ön pénzügyi adatai soha nem kerülnek a hálózatra. Az árfolyamokat saját maga adja meg, így bármikor módosíthatja azokat a beállításokban.
 
 ### Hibát találtam / funkció kérésem van
 

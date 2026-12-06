@@ -1,6 +1,6 @@
 # Pomoc techniczna Milli
 
-**Ostatnia aktualizacja:** 3 października 2026
+**Ostatnia aktualizacja:** 6 grudnia 2026
 
 Milli to prywatna aplikacja do śledzenia finansów osobistych, działająca
 przede wszystkim offline, na iPhone'a i Apple Watch.
@@ -59,8 +59,9 @@ zwrotów. Złóż wniosek na stronie
 
 Tak. Milli nie ma serwera, analityki, reklam ani zewnętrznych SDK. Twoje dane
 pozostają na Twoim urządzeniu, a — tylko jeśli włączysz synchronizację
-iCloud — w Twoim prywatnym koncie iCloud, do którego nie mamy dostępu. Pełne
-informacje znajdziesz w
+iCloud — w Twoim prywatnym koncie iCloud, do którego nie mamy dostępu. Jedyne,
+o co Milli pyta internet, to czy w App Store jest nowsza wersja, a to sprawdzenie
+nie zawiera żadnych Twoich danych. Pełne informacje znajdziesz w
 [Polityce prywatności](../../privacy/pl/).
 
 ### Jak działa Smart Chat?
@@ -78,6 +79,42 @@ Dotknij wiadomości i wybierz właściwą kategorię. Milli zapamiętuje Twój w
 klasyfikuje to słowo tak samo następnym razem, więc jednorazowa pomyłka nie
 utrwala się. Możesz przejrzeć słowa, których Milli się nauczyła, i usunąć
 dowolne z nich w ustawieniach aplikacji.
+
+### Jak zmienić kwotę jednej płatności cyklicznej?
+
+Czasem rachunek jest nieco wyższy lub niższy niż zwykle. Otwórz stronę
+**Cykliczne**, wybierz **Zapłacone** w harmonogramie płatności i dotknij
+płatności. Dotknij obciążenia, które chcesz zmienić, wpisz kwotę, którą
+faktycznie zapłaciłeś(-aś), i zapisz.
+
+Zmienia się tylko to jedno obciążenie. Płatność cykliczna zachowuje swoją zwykłą
+kwotę dla przyszłych obciążeń, a sumy na stronie korzystają z wpisanej przez
+Ciebie kwoty. Ikona ołówka oznacza każde obciążenie, które zostało przez Ciebie
+skorygowane.
+
+### Ustawienia pokazują, że dostępna jest nowa wersja
+
+Milli raz dziennie sprawdza w App Store, czy jest dostępna nowsza wersja. Gdy
+taka jest, na przycisku ustawień pojawia się mała kropka, a w ustawieniach
+wyświetla się baner z napisem „Dostępna wersja …” i przyciskiem **Aktualizuj**,
+który otwiera App Store. Kropka znika, gdy tylko otworzysz ustawienia, a baner
+możesz zamknąć jego przyciskiem ×; ten sam wiersz pozostaje w informacjach o
+wersji na dole ustawień. Wszystko to znika samoczynnie po zainstalowaniu
+aktualizacji.
+
+Sprawdzanie nie wysyła niczego poza identyfikatorem App Store samej Milli —
+żadnych Twoich danych.
+
+### Dostałem(-am) powiadomienie z prośbą o otwarcie Milli
+
+Jeśli powiadomienia Milli są włączone, wysyła ona dyskretne przypomnienie, gdy
+nie otwierasz aplikacji przez trzy dni, i kolejne po siedmiu, aby Twoje zapisy
+nie zostawały w tyle. Otwarcie Milli resetuje oba, więc przy regularnym
+korzystaniu nigdy ich nie zobaczysz. Nigdy nie pokazują kwot ani sald.
+
+Aby je wyłączyć, wyłącz powiadomienia Milli w **Ustawienia → Powiadomienia →
+Milli** na swoim iPhonie. To wyłącza również przypomnienia o płatnościach
+cyklicznych.
 
 ### Moje dane nie synchronizują się między urządzeniami
 
@@ -111,9 +148,9 @@ zanim zmiana wejdzie w życie.
 
 ### Kursy wymiany wyglądają na błędne
 
-Milli nie pobiera kursów na żywo — z założenia w ogóle nie wykonuje żądań
-sieciowych. Kursy wymiany to te, które wprowadzasz samodzielnie, więc możesz
-je aktualizować w ustawieniach, kiedy tylko chcesz.
+Milli nie pobiera kursów na żywo — z założenia Twoje dane finansowe nigdy nie
+są przesyłane przez sieć. Kursy wymiany to te, które wprowadzasz samodzielnie,
+więc możesz je aktualizować w ustawieniach, kiedy tylko chcesz.
 
 ### Znalazłem(-am) błąd / mam propozycję funkcji
 

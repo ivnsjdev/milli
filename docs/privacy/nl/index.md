@@ -1,11 +1,11 @@
 # Privacybeleid voor Milli
 
 **Ingangsdatum:** 1 augustus 2026
-**Laatst bijgewerkt:** 3 oktober 2026
+**Laatst bijgewerkt:** 6 december 2026
 
 ## Kort samengevat
 
-Milli verzamelt uw gegevens niet. Er is geen Milli-server, geen analyse, geen advertenties, geen tracking en geen SDK's van derden. Alles wat u invoert blijft op uw apparaat en — alleen als u iCloud-synchronisatie inschakelt — in uw eigen privé-iCloud-account, waar wij geen toegang toe hebben.
+Milli verzamelt uw gegevens niet. Er is geen Milli-server, geen analyse, geen advertenties, geen tracking en geen SDK's van derden. Alles wat u invoert blijft op uw apparaat en — alleen als u iCloud-synchronisatie inschakelt — in uw eigen privé-iCloud-account, waar wij geen toegang toe hebben. Het enige netwerkverzoek dat Milli uit zichzelf doet, is een controle bij de App Store van Apple of er een nieuwere versie van de app is, en daarin zitten geen van uw gegevens.
 
 ## Wie wij zijn
 
@@ -28,8 +28,9 @@ Milli is een persoonlijke financiële app. De informatie die u invoert wordt opg
 | App-instellingen en voorkeuren | Op uw apparaat | Nee |
 | Woorden die Milli leert van uw chatcorrecties | Op uw apparaat | Nee |
 | Transacties die u invoert op Apple Watch | Op uw Apple Watch, daarna op uw iPhone | Nee |
+| De nieuwste Milli-versie die de App Store heeft gemeld | Op uw apparaat | Nee |
 
-Wij verzamelen, verzenden, verkopen, verhuren of delen niets hiervan, omdat de app niet in staat is om iets waar dan ook naartoe te sturen. Milli doet geen netwerkverzoeken naar enige server die door ons of door derden wordt beheerd.
+Wij verzamelen, verzenden, verkopen, verhuren of delen niets hiervan, omdat de app niet in staat is om iets waar dan ook naartoe te sturen. Milli doet geen netwerkverzoeken naar enige server die door ons wordt beheerd. Het enige verzoek dat het überhaupt doet — de hieronder beschreven controle op updates — gaat naar Apple en bevat geen van uw gegevens.
 
 ## Smart Chat en intelligentie op het apparaat
 
@@ -38,6 +39,14 @@ Met **Smart Chat** van Milli kunt u een transactie vastleggen door deze in gewon
 Dit alles gebeurt **op uw apparaat**. Milli gebruikt Apple's intelligentie op het apparaat en de in iOS ingebouwde tekstfuncties op het apparaat, met een eenvoudige op regels gebaseerde lezer als terugvaloptie wanneer deze niet beschikbaar zijn. Er is geen AI-server: uw bericht wordt op het apparaat gelezen en wordt nooit naar ons of naar een derde partij verzonden.
 
 Wanneer u de categorie voor een notitie kiest of corrigeert, onthoudt Milli dat woord zodat dezelfde notitie zichzelf de volgende keer indeelt. Deze aangeleerde koppelingen tussen woord en categorie worden alleen op uw apparaat opgeslagen, samen met de rest van uw gegevens, en worden nooit verzonden. U kunt ze bekijken, en elk ervan verwijderen, in de app. Milli gebruikt niet wat u typt, noch iets anders dat u invoert, om enig machine-learningmodel te trainen.
+
+## Controleren op updates
+
+Hoogstens één keer per dag, wanneer u Milli opent, vraagt de app aan de openbare opzoekdienst van de App Store van Apple (`itunes.apple.com`) welke versie van Milli op dat moment beschikbaar is. Het verzoek bevat alleen Milli's eigen App Store-ID — geen account, geen apparaat-ID en niets dat u heeft ingevoerd. Het antwoord van Apple is een versienummer.
+
+Als die versie nieuwer is dan de versie die u gebruikt, tonen de instellingen van Milli "Versie … beschikbaar" met een link naar de App Store, en verschijnt er een kleine stip op de instellingenknop totdat u de instellingen opent. Milli bewaart het doorgegeven versienummer, en de datum van de laatste controle, alleen op uw apparaat.
+
+Zoals elke verbinding met internet bereikt het verzoek Apple vanaf het netwerkadres van uw apparaat, en Apple behandelt het volgens het [Apple Privacy Policy](https://www.apple.com/legal/privacy/). Niets over het verzoek of het antwoord wordt naar ons verzonden. Als uw apparaat offline is, vindt de controle gewoon niet plaats en wordt die later opnieuw geprobeerd; de rest van de app ondervindt daar geen hinder van.
 
 ## iCloud-synchronisatie (optioneel)
 
@@ -76,6 +85,8 @@ Milli vraagt alleen om toegang tot de camera of fotobibliotheek wanneer u ervoor
 ## Meldingen
 
 Als u herinneringen voor terugkerende betalingen inschakelt, plant Milli **lokale meldingen** op uw apparaat. Deze worden op het apparaat zelf gegenereerd door iOS. Er is geen pushserver bij betrokken en er verlaat geen herinneringsinhoud uw apparaat.
+
+Zodra meldingen zijn toegestaan, plant Milli ook twee subtiele herinneringen om uw administratie bij te houden: één als u de app drie dagen niet heeft geopend, en één na zeven dagen. Het openen van Milli reset beide, dus als u de app regelmatig gebruikt, ziet u ze nooit. Ook dit zijn lokale meldingen, gepland op uw apparaat, en ze bevatten geen bedragen, saldi of andere financiële gegevens, omdat meldingen op uw toegangsscherm kunnen verschijnen. Milli vraagt nooit alleen voor deze herinneringen om toestemming voor meldingen. U kunt alle meldingen van Milli op elk moment uitschakelen via **Instellingen → Berichtgeving → Milli** op uw apparaat.
 
 ## Aankopen
 

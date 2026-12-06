@@ -1,6 +1,6 @@
 # Milli-support
 
-**Senast uppdaterad:** 3 oktober 2026
+**Senast uppdaterad:** 6 december 2026
 
 Milli är en privat, offline-first app för privatekonomi till iPhone och Apple
 Watch.
@@ -57,8 +57,9 @@ Begär en på [reportaproblem.apple.com](https://reportaproblem.apple.com).
 Ja. Milli har ingen server, ingen analys, ingen reklam och inga SDK:er från
 tredje part. Dina uppgifter stannar på din enhet, och — endast om du
 aktiverar iCloud-synkronisering — i ditt eget privata iCloud-konto, som vi
-inte har tillgång till. Se [integritetspolicyn](../../privacy/sv/) för
-fullständiga detaljer.
+inte har tillgång till. Det enda Milli frågar internet om är huruvida en nyare version
+finns i App Store, och den kontrollen innehåller inga av dina uppgifter. Se
+[integritetspolicyn](../../privacy/sv/) för fullständiga detaljer.
 
 ### Hur fungerar Smart Chat?
 
@@ -75,6 +76,37 @@ Tryck på meddelandet och välj rätt kategori. Milli kommer ihåg ditt val och
 sorterar det ordet på samma sätt nästa gång, så ett engångsmisstag fastnar inte.
 Du kan granska de ord Milli har lärt sig, och ta bort vilka som helst av dem, i
 appens inställningar.
+
+### Hur ändrar jag beloppet för en enskild återkommande betalning?
+
+Ibland blir en räkning lite högre eller lägre än vanligt. Öppna sidan **Återkommande**,
+välj **Betalt** i betalningsschemat och tryck på betalningen. Tryck på debiteringen du
+vill ändra, ange beloppet du faktiskt betalade och spara.
+
+Bara den debiteringen ändras. Den återkommande betalningen behåller sitt vanliga belopp
+för framtida debiteringar, och sidans summor använder beloppet du angav. En pennikon
+markerar varje debitering som du har justerat.
+
+### Inställningarna säger att en ny version finns tillgänglig
+
+Milli kontrollerar App Store en gång om dagen efter en nyare version. När det finns en
+visas en liten prick på inställningsknappen, och inställningarna visar en banner med
+texten ”Version … finns tillgänglig” och en **Uppdatera**-knapp som öppnar App Store.
+Pricken försvinner när du har öppnat inställningarna, och du kan stänga bannern
+med dess ×; samma rad finns kvar i versionsinformationen längst ned i inställningarna.
+Allt detta försvinner av sig självt när du installerar uppdateringen.
+
+Kontrollen skickar inget annat än Millis eget App Store-ID — inga av dina uppgifter.
+
+### Jag fick en avisering som bad mig öppna Milli
+
+Om Millis aviseringar är på skickar den en vänlig påminnelse när du inte har öppnat
+appen på tre dagar, och en till efter sju, så att din bokföring inte halkar efter. Att
+öppna Milli återställer båda, så vid regelbunden användning ser du dem aldrig. De visar
+aldrig belopp eller saldon.
+
+För att stoppa dem, stäng av aviseringar för Milli under **Inställningar → Notiser →
+Milli** på din iPhone. Det stoppar även påminnelser för återkommande betalningar.
 
 ### Mina uppgifter synkroniseras inte mellan enheter
 
@@ -107,8 +139,8 @@ Du ombeds autentisera dig en gång innan ändringen träder i kraft.
 
 ### Växelkurserna verkar fel
 
-Milli hämtar inga aktuella kurser — den gör inga nätverksanrop alls, av
-design. Växelkurserna är de du själv anger, så du kan uppdatera dem i
+Milli hämtar inga aktuella kurser — dina finansiella uppgifter går aldrig över
+nätverket, av design. Växelkurserna är de du själv anger, så du kan uppdatera dem i
 inställningarna när du vill.
 
 ### Jag har hittat en bugg / Jag har ett funktionsönskemål

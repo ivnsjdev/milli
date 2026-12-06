@@ -1,14 +1,16 @@
 # Integritetspolicy för Milli
 
 **Gäller från:** 1 augusti 2026
-**Senast uppdaterad:** 3 oktober 2026
+**Senast uppdaterad:** 6 december 2026
 
 ## Kortversionen
 
 Milli samlar inte in dina uppgifter. Det finns ingen Milli-server, ingen analys,
 ingen reklam, ingen spårning och inga SDK:er från tredje part. Allt du skriver in
 stannar på din enhet, och — endast om du aktiverar iCloud-synkronisering — i ditt
-eget privata iCloud-konto, som vi inte har tillgång till.
+eget privata iCloud-konto, som vi inte har tillgång till. Det enda nätverksanrop Milli
+gör på egen hand är en kontroll hos Apples App Store efter en nyare version av appen,
+och den innehåller inga av dina uppgifter.
 
 ## Vem vi är
 
@@ -33,10 +35,13 @@ enhet i en lokal databas. Vi tar aldrig emot den.
 | Appinställningar och preferenser | På din enhet | Nej |
 | Ord Milli lär sig av dina rättelser i chatten | På din enhet | Nej |
 | Transaktioner du skriver in på Apple Watch | På din Apple Watch, sedan på din iPhone | Nej |
+| Den senaste Milli-versionen som App Store rapporterade | På din enhet | Nej |
 
 Vi samlar inte in, överför, säljer, hyr ut eller delar något av detta, eftersom
-appen inte har någon möjlighet att skicka det någonstans. Milli gör inga
-nätverksanrop till någon server som drivs av oss eller av tredje part.
+appen inte har någon möjlighet att skicka det någonstans. Milli gör inga nätverksanrop
+till någon server som drivs av oss. Det enda anrop den gör över huvud taget —
+uppdateringskontrollen som beskrivs nedan — går till Apple och innehåller inga av dina
+uppgifter.
 
 ## Smart Chat och intelligens på enheten
 
@@ -56,6 +61,23 @@ kopplingar mellan ord och kategori lagras endast på din enhet, tillsammans med
 resten av dina uppgifter, och överförs aldrig. Du kan granska dem, och ta bort
 vilka som helst av dem, i appen. Milli använder inte det du skriver, eller något
 annat du matar in, för att träna någon maskininlärningsmodell.
+
+## Kontroll av uppdateringar
+
+Högst en gång om dagen, när du öppnar Milli, frågar appen Apples offentliga söktjänst
+för App Store (`itunes.apple.com`) vilken version av Milli som för närvarande finns
+tillgänglig. Anropet innehåller endast Millis eget App Store-ID — inget konto, ingen
+enhetsidentifierare och inget som du har skrivit in. Apples svar är ett versionsnummer.
+
+Om den versionen är nyare än den du kör visar Millis inställningar ”Version … finns
+tillgänglig” med en länk till App Store, och en liten prick visas på inställningsknappen
+tills du öppnar inställningarna. Milli lagrar versionsnumret den fick, och datumet för
+den senaste kontrollen, endast på din enhet.
+
+Som all anslutning till internet når anropet Apple från din enhets nätverksadress, och
+Apple hanterar det enligt [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
+Inget om anropet eller dess svar skickas till oss. Om din enhet är offline sker
+kontrollen helt enkelt inte och görs på nytt senare; resten av appen påverkas inte.
 
 ## iCloud-synkronisering (valfritt)
 
@@ -134,6 +156,15 @@ någonstans och kommer inte åt ditt bibliotek i bakgrunden.
 Om du aktiverar påminnelser för återkommande betalningar schemalägger Milli
 **lokala aviseringar** på din enhet. Dessa genereras på enheten av iOS. Ingen
 push-server är inblandad och inget påminnelseinnehåll lämnar din enhet.
+
+När aviseringar är tillåtna schemalägger Milli även två vänliga påminnelser för att
+hålla din bokföring uppdaterad: en om du inte har öppnat appen på tre dagar, och en
+efter sju. Att öppna Milli återställer båda, så om du använder appen regelbundet ser du
+dem aldrig. De är också lokala aviseringar, schemalagda på din enhet, och de innehåller
+inga belopp, saldon eller andra finansiella uppgifter, eftersom aviseringar kan visas på
+din låsskärm. Milli ber aldrig om tillstånd för aviseringar enbart för dessa
+påminnelser. Du kan när som helst stänga av alla Millis aviseringar under
+**Inställningar → Notiser → Milli** på din enhet.
 
 ## Köp
 

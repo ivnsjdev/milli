@@ -1,7 +1,7 @@
 # Dasar Privasi untuk Milli
 
 **Tarikh berkuat kuasa:** 1 Ogos 2026
-**Kemas kini terakhir:** 3 Oktober 2026
+**Kemas kini terakhir:** 6 Disember 2026
 
 ## Versi ringkas
 
@@ -9,7 +9,9 @@ Milli tidak mengumpul data anda. Tiada pelayan Milli, tiada analitik, tiada
 pengiklanan, tiada penjejakan, dan tiada SDK pihak ketiga. Semua yang anda
 masukkan kekal pada peranti anda, dan — hanya jika anda mengaktifkan
 penyegerakan iCloud — dalam akaun iCloud peribadi anda sendiri, yang tidak
-dapat kami akses.
+dapat kami akses. Satu-satunya permintaan rangkaian yang dibuat oleh Milli
+dengan sendirinya ialah semakan dengan App Store Apple untuk versi aplikasi yang
+lebih baharu, dan ia tidak membawa sebarang data anda.
 
 ## Siapa kami
 
@@ -35,12 +37,14 @@ menerimanya.
 | Tetapan dan keutamaan aplikasi | Pada peranti anda | Tidak |
 | Perkataan yang dipelajari Milli daripada pembetulan sembang anda | Pada peranti anda | Tidak |
 | Transaksi yang anda masukkan pada Apple Watch | Pada Apple Watch anda, kemudian pada iPhone anda | Tidak |
+| Versi Milli terkini yang dilaporkan oleh App Store | Pada peranti anda | Tidak |
 
 Kami tidak mengumpul, menghantar, menjual, menyewakan, atau berkongsi mana-mana
 daripadanya, kerana aplikasi ini tidak mempunyai keupayaan untuk menghantarnya
 ke mana-mana. Milli tidak membuat sebarang permintaan rangkaian kepada
-mana-mana pelayan yang dikendalikan oleh kami atau oleh mana-mana pihak
-ketiga.
+mana-mana pelayan yang dikendalikan oleh kami. Satu-satunya permintaan yang
+dibuatnya — semakan kemas kini yang diterangkan di bawah — pergi kepada Apple
+dan tidak mengandungi sebarang data anda.
 
 ## Smart Chat dan kecerdasan pada peranti
 
@@ -63,6 +67,27 @@ tidak pernah dihantar. Anda boleh menyemaknya, dan mengeluarkan mana-mana
 daripadanya, dalam aplikasi. Milli tidak menggunakan apa yang anda taip,
 atau apa-apa lain yang anda masukkan, untuk melatih sebarang model
 pembelajaran mesin.
+
+## Menyemak kemas kini
+
+Paling banyak sekali sehari, apabila anda membuka Milli, aplikasi ini bertanya
+kepada perkhidmatan carian App Store awam Apple (`itunes.apple.com`) versi Milli
+yang manakah tersedia pada masa ini. Permintaan itu hanya mengandungi ID App
+Store Milli sendiri — tiada akaun, tiada pengecam peranti, dan tiada apa-apa
+yang telah anda masukkan. Jawapan Apple ialah nombor versi.
+
+Jika versi itu lebih baharu daripada versi yang anda gunakan, tetapan Milli
+menunjukkan "Versi … tersedia" dengan pautan ke App Store, dan satu titik kecil
+muncul pada butang tetapan sehingga anda membuka tetapan. Milli menyimpan nombor
+versi yang diberitahu kepadanya, dan tarikh semakan terakhir, pada peranti anda
+sahaja.
+
+Seperti mana-mana sambungan ke internet, permintaan itu sampai kepada Apple
+daripada alamat rangkaian peranti anda, dan Apple mengendalikannya di bawah
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Tiada apa-apa
+tentang permintaan itu atau jawapannya dihantar kepada kami. Jika peranti anda
+berada di luar talian, semakan itu tidak berlaku dan akan dicuba semula
+kemudian; bahagian lain aplikasi tidak terjejas.
 
 ## Penyegerakan iCloud (pilihan)
 
@@ -147,6 +172,17 @@ Jika anda mengaktifkan peringatan untuk pembayaran berulang, Milli
 menjadualkan **pemberitahuan setempat** pada peranti anda. Ini dijana pada
 peranti itu sendiri oleh iOS. Tiada pelayan tolak yang terlibat dan tiada
 kandungan peringatan yang meninggalkan peranti anda.
+
+Setelah pemberitahuan dibenarkan, Milli juga menjadualkan dua peringatan lembut
+untuk memastikan rekod anda sentiasa terkini: satu jika anda tidak membuka
+aplikasi selama tiga hari, dan satu lagi selepas tujuh hari. Membuka Milli
+menetapkan semula kedua-duanya, jadi jika anda menggunakannya dengan kerap, anda
+tidak akan melihatnya. Ini juga pemberitahuan setempat, dijadualkan pada peranti
+anda, dan ia tidak mengandungi jumlah, baki, atau butiran kewangan lain, kerana
+pemberitahuan boleh muncul pada skrin kunci anda. Milli tidak pernah meminta
+kebenaran pemberitahuan semata-mata untuk peringatan ini. Anda boleh mematikan
+semua pemberitahuan Milli pada bila-bila masa dalam **Tetapan → Pemberitahuan →
+Milli** pada peranti anda.
 
 ## Pembelian
 

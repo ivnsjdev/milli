@@ -1,14 +1,17 @@
 # Polityka prywatności Milli
 
 **Data wejścia w życie:** 1 sierpnia 2026
-**Ostatnia aktualizacja:** 3 października 2026
+**Ostatnia aktualizacja:** 6 grudnia 2026
 
 ## W skrócie
 
 Milli nie zbiera Twoich danych. Nie istnieje żaden serwer Milli, ani analityka,
 reklamy, śledzenie czy zewnętrzne SDK. Wszystko, co wprowadzisz, pozostaje na
 Twoim urządzeniu, a — tylko jeśli włączysz synchronizację iCloud — w Twoim
-prywatnym koncie iCloud, do którego nie mamy dostępu.
+prywatnym koncie iCloud, do którego nie mamy dostępu. Jedyne żądanie sieciowe,
+jakie Milli wykonuje z własnej inicjatywy, to sprawdzenie w App Store firmy
+Apple, czy jest dostępna nowsza wersja aplikacji, i nie zawiera ono żadnych
+Twoich danych.
 
 ## Kim jesteśmy
 
@@ -34,11 +37,14 @@ otrzymujemy.
 | Ustawienia i preferencje aplikacji | Na Twoim urządzeniu | Nie |
 | Słowa, których Milli uczy się z Twoich poprawek na czacie | Na Twoim urządzeniu | Nie |
 | Transakcje wprowadzone na Apple Watch | Na Twoim Apple Watch, potem na iPhonie | Nie |
+| Najnowsza wersja Milli zgłoszona przez App Store | Na Twoim urządzeniu | Nie |
 
 Nie zbieramy, nie przesyłamy, nie sprzedajemy, nie wynajmujemy ani nie
 udostępniamy niczego z tego, ponieważ aplikacja nie ma możliwości wysłania
 tego gdziekolwiek. Milli nie wykonuje żadnych żądań sieciowych do serwera
-obsługiwanego przez nas ani przez jakąkolwiek stronę trzecią.
+obsługiwanego przez nas. Jedyne żądanie, jakie w ogóle wykonuje — opisane
+poniżej sprawdzanie aktualizacji — trafia do Apple i nie zawiera żadnych Twoich
+danych.
 
 ## Smart Chat i inteligencja na urządzeniu
 
@@ -60,6 +66,26 @@ urządzeniu, obok reszty Twoich danych, i nigdy nie są przesyłane. Możesz je
 przejrzeć i usunąć dowolne z nich w aplikacji. Milli nie wykorzystuje tego, co
 wpisujesz, ani niczego innego, co wprowadzasz, do trenowania jakiegokolwiek
 modelu uczenia maszynowego.
+
+## Sprawdzanie aktualizacji
+
+Najwyżej raz dziennie, gdy otwierasz Milli, aplikacja pyta publiczną usługę
+wyszukiwania App Store firmy Apple (`itunes.apple.com`), która wersja Milli jest
+obecnie dostępna. Żądanie zawiera wyłącznie identyfikator App Store samej Milli
+— żadnego konta, żadnego identyfikatora urządzenia ani niczego, co
+wprowadziłeś(-aś). Odpowiedź Apple to numer wersji.
+
+Jeśli ta wersja jest nowsza niż ta, której używasz, ustawienia Milli wyświetlają
+„Dostępna wersja …” z linkiem do App Store, a na przycisku ustawień pojawia się
+mała kropka, dopóki nie otworzysz ustawień. Milli przechowuje otrzymany numer
+wersji oraz datę ostatniego sprawdzenia wyłącznie na Twoim urządzeniu.
+
+Jak każde połączenie z internetem, żądanie dociera do Apple z adresu sieciowego
+Twojego urządzenia, a Apple przetwarza je zgodnie z
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Nic na temat
+żądania ani odpowiedzi na nie nie jest wysyłane do nas. Jeśli Twoje urządzenie
+jest offline, sprawdzenie po prostu się nie odbywa i jest ponawiane później;
+nie ma to wpływu na resztę aplikacji.
 
 ## Synchronizacja iCloud (opcjonalna)
 
@@ -140,6 +166,17 @@ Jeśli włączysz przypomnienia o płatnościach cyklicznych, Milli planuje
 **powiadomienia lokalne** na Twoim urządzeniu. Są one generowane na
 urządzeniu przez system iOS. Nie jest zaangażowany żaden serwer push, a
 treść przypomnienia nie opuszcza Twojego urządzenia.
+
+Gdy powiadomienia są dozwolone, Milli planuje też dwa dyskretne przypomnienia,
+które pomagają utrzymać Twoje zapisy na bieżąco: jedno, jeśli nie otworzysz
+aplikacji przez trzy dni, i drugie po siedmiu. Otwarcie Milli resetuje oba, więc
+jeśli korzystasz z niej regularnie, nigdy ich nie zobaczysz. To również
+powiadomienia lokalne, planowane na Twoim urządzeniu, i nie zawierają żadnych
+kwot, sald ani innych danych finansowych, ponieważ powiadomienia mogą pojawiać
+się na ekranie blokady. Milli nigdy nie prosi o zgodę na powiadomienia tylko ze
+względu na te przypomnienia. Możesz w każdej chwili wyłączyć wszystkie
+powiadomienia Milli w **Ustawienia → Powiadomienia → Milli** na swoim
+urządzeniu.
 
 ## Zakupy
 

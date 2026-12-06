@@ -1,14 +1,17 @@
 # Informativa sulla privacy di Milli
 
 **Data di entrata in vigore:** 1° agosto 2026
-**Ultimo aggiornamento:** 3 ottobre 2026
+**Ultimo aggiornamento:** 6 dicembre 2026
 
 ## In breve
 
 Milli non raccoglie i tuoi dati. Non esiste un server di Milli, né analisi,
 pubblicità, tracciamento o SDK di terze parti. Tutto ciò che inserisci resta sul
 tuo dispositivo e — solo se attivi la sincronizzazione iCloud — nel tuo account
-iCloud privato, a cui non possiamo accedere.
+iCloud privato, a cui non possiamo accedere. L'unica richiesta di rete che Milli
+effettua di propria iniziativa è un controllo presso l'App Store di Apple per
+sapere se esiste una versione più recente dell'app, e non contiene nessuno dei
+tuoi dati.
 
 ## Chi siamo
 
@@ -33,11 +36,13 @@ salvate sul tuo dispositivo in un database locale. Non le riceviamo mai.
 | Impostazioni e preferenze dell'app | Sul tuo dispositivo | No |
 | Parole che Milli impara dalle tue correzioni nella chat | Sul tuo dispositivo | No |
 | Transazioni inserite su Apple Watch | Sul tuo Apple Watch, poi sul tuo iPhone | No |
+| L'ultima versione di Milli segnalata dall'App Store | Sul tuo dispositivo | No |
 
 Non raccogliamo, trasmettiamo, vendiamo, affittiamo o condividiamo nulla di
 tutto ciò, perché l'app non è in grado di inviarlo da nessuna parte. Milli non
-effettua alcuna richiesta di rete verso un server gestito da noi o da terze
-parti.
+effettua alcuna richiesta di rete verso un server gestito da noi. L'unica
+richiesta che effettua in assoluto — il controllo degli aggiornamenti descritto
+più avanti — è diretta ad Apple e non contiene nessuno dei tuoi dati.
 
 ## Smart Chat e intelligenza sul dispositivo
 
@@ -58,6 +63,27 @@ tuo dispositivo, insieme al resto dei tuoi dati, e non vengono mai trasmesse.
 Puoi consultarle, ed eliminarne una qualsiasi, nell'app. Milli non utilizza
 ciò che digiti, né nient'altro che inserisci, per addestrare alcun modello di
 machine learning.
+
+## Controllo degli aggiornamenti
+
+Al massimo una volta al giorno, quando apri Milli, l'app chiede al servizio
+pubblico di ricerca dell'App Store di Apple (`itunes.apple.com`) quale versione di
+Milli è attualmente disponibile. La richiesta contiene solo l'ID App Store di
+Milli — nessun account, nessun identificatore del dispositivo e niente di ciò che
+hai inserito. La risposta di Apple è un numero di versione.
+
+Se quella versione è più recente di quella che stai usando, le impostazioni di
+Milli mostrano "Versione … disponibile" con un link all'App Store, e un piccolo
+punto compare sul pulsante delle impostazioni finché non apri le impostazioni.
+Milli conserva il numero di versione ricevuto, e la data dell'ultimo controllo,
+solo sul tuo dispositivo.
+
+Come qualsiasi connessione a internet, la richiesta raggiunge Apple dall'indirizzo
+di rete del tuo dispositivo, e Apple la gestisce secondo la
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Nulla riguardo alla
+richiesta o alla sua risposta viene inviato a noi. Se il tuo dispositivo è
+offline, il controllo semplicemente non avviene e viene ritentato più tardi; il
+resto dell'app non ne risente.
 
 ## Sincronizzazione iCloud (facoltativa)
 
@@ -137,6 +163,16 @@ Se attivi i promemoria per i pagamenti ricorrenti, Milli pianifica
 **notifiche locali** sul tuo dispositivo. Queste vengono generate sul
 dispositivo da iOS. Nessun server push è coinvolto e nessun contenuto del
 promemoria lascia il tuo dispositivo.
+
+Una volta consentite le notifiche, Milli pianifica anche due promemoria discreti
+per aiutarti a tenere aggiornati i tuoi registri: uno se non apri l'app da tre
+giorni, e uno dopo sette. Aprire Milli li azzera entrambi, quindi se la usi
+regolarmente non li vedi mai. Anche questi sono notifiche locali, pianificate sul
+tuo dispositivo, e non contengono importi, saldi o altri dettagli finanziari,
+perché le notifiche possono comparire sulla schermata di blocco. Milli non chiede
+mai il permesso per le notifiche solo per questi promemoria. Puoi disattivare
+tutte le notifiche di Milli in qualsiasi momento in **Impostazioni → Notifiche →
+Milli** sul tuo dispositivo.
 
 ## Acquisti
 

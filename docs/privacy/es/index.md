@@ -1,7 +1,7 @@
 # Política de Privacidad de Milli
 
 **Fecha de entrada en vigor:** 1 de agosto de 2026
-**Última actualización:** 3 de octubre de 2026
+**Última actualización:** 6 de diciembre de 2026
 
 ## La versión resumida
 
@@ -9,6 +9,9 @@ Milli no recopila tus datos. No existe ningún servidor de Milli, ni análisis,
 ni publicidad, ni seguimiento, ni SDK de terceros. Todo lo que introduces
 permanece en tu dispositivo y — solo si activas la sincronización con
 iCloud — en tu propia cuenta privada de iCloud, a la que no podemos acceder.
+La única solicitud de red que Milli realiza por sí sola es una comprobación con
+la App Store de Apple para saber si hay una versión más reciente de la app, y no
+contiene ninguno de tus datos.
 
 ## Quiénes somos
 
@@ -33,11 +36,13 @@ almacena en tu dispositivo, en una base de datos local. Nunca la recibimos.
 | Ajustes y preferencias de la app | En tu dispositivo | No |
 | Palabras que Milli aprende de tus correcciones en el chat | En tu dispositivo | No |
 | Transacciones que introduces en el Apple Watch | En tu Apple Watch, y luego en tu iPhone | No |
+| La última versión de Milli que indicó la App Store | En tu dispositivo | No |
 
 No recopilamos, transmitimos, vendemos, alquilamos ni compartimos nada de
 esto, porque la app no tiene capacidad para enviarlo a ningún sitio. Milli no
-realiza solicitudes de red a ningún servidor operado por nosotros ni por
-terceros.
+realiza solicitudes de red a ningún servidor operado por nosotros. La única
+solicitud que realiza — la comprobación de actualizaciones descrita más abajo —
+va dirigida a Apple y no contiene ninguno de tus datos.
 
 ## Smart Chat e inteligencia en el dispositivo
 
@@ -58,6 +63,27 @@ dispositivo, junto con el resto de tus datos, y nunca se transmiten. Puedes
 consultarlas, y eliminar cualquiera de ellas, en la app. Milli no usa lo que
 escribes, ni nada más que introduzcas, para entrenar ningún modelo de
 aprendizaje automático.
+
+## Comprobación de actualizaciones
+
+Como máximo una vez al día, cuando abres Milli, la app pregunta al servicio
+público de consulta de la App Store de Apple (`itunes.apple.com`) qué versión de
+Milli está disponible actualmente. La solicitud contiene solo el identificador de
+Milli en la App Store — ninguna cuenta, ningún identificador del dispositivo y
+nada de lo que hayas introducido. La respuesta de Apple es un número de versión.
+
+Si esa versión es más reciente que la que estás usando, los ajustes de Milli
+muestran "Versión … disponible" con un enlace a la App Store, y aparece un pequeño
+punto en el botón de ajustes hasta que abres los ajustes. Milli guarda el número
+de versión que se le indicó, y la fecha de la última comprobación, solo en tu
+dispositivo.
+
+Como cualquier conexión a internet, la solicitud llega a Apple desde la dirección
+de red de tu dispositivo, y Apple la gestiona según la
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Nada sobre la
+solicitud o su respuesta se nos envía. Si tu dispositivo no tiene conexión, la
+comprobación simplemente no se produce y se vuelve a intentar más tarde; el resto
+de la app no se ve afectado.
 
 ## Sincronización con iCloud (opcional)
 
@@ -142,6 +168,16 @@ Si activas los recordatorios para pagos recurrentes, Milli programa
 **notificaciones locales** en tu dispositivo. Estas se generan en el propio
 dispositivo mediante iOS. No interviene ningún servidor de notificaciones
 push y ningún contenido del recordatorio sale de tu dispositivo.
+
+Una vez permitidas las notificaciones, Milli también programa dos recordatorios
+discretos para que mantengas tus registros al día: uno si no has abierto la app
+en tres días, y otro a los siete. Abrir Milli reinicia ambos, así que si la usas
+con regularidad nunca los verás. También son notificaciones locales, programadas
+en tu dispositivo, y no contienen importes, saldos ni ningún otro dato
+financiero, porque las notificaciones pueden aparecer en tu pantalla de bloqueo.
+Milli nunca pide permiso para enviar notificaciones solo para estos
+recordatorios. Puedes desactivar todas las notificaciones de Milli en cualquier
+momento en **Ajustes → Notificaciones → Milli** en tu dispositivo.
 
 ## Compras
 

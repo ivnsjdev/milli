@@ -1,14 +1,17 @@
 # Politica de confidențialitate pentru Milli
 
 **Data intrării în vigoare:** 1 august 2026
-**Ultima actualizare:** 3 octombrie 2026
+**Ultima actualizare:** 6 decembrie 2026
 
 ## Pe scurt
 
 Milli nu îți colectează datele. Nu există niciun server Milli, nicio analiză,
 nicio publicitate, nicio urmărire și niciun SDK de la terți. Tot ce introduci
 rămâne pe dispozitivul tău și — doar dacă activezi sincronizarea cu iCloud —
-în propriul tău cont privat de iCloud, la care nu putem avea acces.
+în propriul tău cont privat de iCloud, la care nu putem avea acces. Singura
+solicitare de rețea pe care Milli o face din proprie inițiativă este o
+verificare la App Store-ul Apple pentru o versiune mai nouă a aplicației, iar
+aceasta nu transportă niciuna dintre datele tale.
 
 ## Cine suntem
 
@@ -34,11 +37,13 @@ primim niciodată.
 | Setările și preferințele aplicației | Pe dispozitivul tău | Nu |
 | Cuvintele pe care Milli le învață din corecțiile tale din chat | Pe dispozitivul tău | Nu |
 | Tranzacțiile pe care le introduci pe Apple Watch | Pe Apple Watch-ul tău, apoi pe iPhone-ul tău | Nu |
+| Cea mai recentă versiune Milli raportată de App Store | Pe dispozitivul tău | Nu |
 
 Nu colectăm, nu transmitem, nu vindem, nu închiriem și nu partajăm nimic din
 acestea, deoarece aplicația nu are capacitatea de a le trimite nicăieri.
-Milli nu face nicio solicitare de rețea către niciun server operat de noi sau
-de vreun terț.
+Milli nu face nicio solicitare de rețea către niciun server operat de noi.
+Singura solicitare pe care o face — verificarea actualizărilor descrisă mai jos
+— merge către Apple și nu conține niciuna dintre datele tale.
 
 ## Smart Chat și inteligența de pe dispozitiv
 
@@ -59,6 +64,27 @@ alături de restul datelor tale, și nu sunt niciodată transmise. Le poți cons
 și poți elimina oricare dintre ele, în aplicație. Milli nu folosește ceea ce
 scrii, nici altceva din ce introduci, pentru a antrena vreun model de învățare
 automată.
+
+## Verificarea actualizărilor
+
+Cel mult o dată pe zi, când deschizi Milli, aplicația întreabă serviciul public
+de căutare al App Store-ului Apple (`itunes.apple.com`) ce versiune de Milli
+este disponibilă în prezent. Solicitarea conține doar ID-ul App Store al
+aplicației Milli — niciun cont, niciun identificator de dispozitiv și nimic din
+ce ai introdus. Răspunsul Apple este un număr de versiune.
+
+Dacă acea versiune este mai nouă decât cea pe care o folosești, setările Milli
+afișează „Versiunea … este disponibilă” cu un link către App Store, iar pe
+butonul de setări apare un mic punct până când deschizi setările. Milli
+stochează numărul de versiune primit și data ultimei verificări doar pe
+dispozitivul tău.
+
+Ca orice conexiune la internet, solicitarea ajunge la Apple de la adresa de
+rețea a dispozitivului tău, iar Apple o procesează conform
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Nimic despre
+solicitare sau despre răspunsul ei nu ne este trimis nouă. Dacă dispozitivul tău
+este offline, verificarea pur și simplu nu are loc și este reîncercată mai
+târziu; restul aplicației nu este afectat.
 
 ## Sincronizarea cu iCloud (opțională)
 
@@ -142,6 +168,16 @@ Dacă activezi mementourile pentru plăți recurente, Milli programează
 **notificări locale** pe dispozitivul tău. Acestea sunt generate direct pe
 dispozitiv de către iOS. Niciun server de tip push nu este implicat și niciun
 conținut al mementourilor nu părăsește dispozitivul tău.
+
+După ce notificările sunt permise, Milli programează și două mementouri discrete
+ca să-ți păstrezi evidențele la zi: unul dacă nu ai deschis aplicația de trei
+zile și unul după șapte. Deschiderea Milli le resetează pe amândouă, așa că,
+dacă o folosești regulat, nu le vezi niciodată. Și acestea sunt notificări
+locale, programate pe dispozitivul tău, și nu conțin sume, solduri sau alte
+detalii financiare, deoarece notificările pot apărea pe ecranul de blocare.
+Milli nu cere niciodată permisiunea pentru notificări doar pentru aceste
+mementouri. Poți dezactiva oricând toate notificările Milli din **Setări →
+Notificări → Milli** pe dispozitivul tău.
 
 ## Achiziții
 

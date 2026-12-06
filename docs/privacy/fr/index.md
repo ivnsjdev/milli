@@ -1,7 +1,7 @@
 # Politique de confidentialité de Milli
 
 **Date d'entrée en vigueur :** 1er août 2026
-**Dernière mise à jour :** 3 octobre 2026
+**Dernière mise à jour :** 6 décembre 2026
 
 ## En bref
 
@@ -9,7 +9,10 @@ Milli ne collecte pas vos données. Il n'existe aucun serveur Milli, aucun outil
 d'analyse, aucune publicité, aucun suivi et aucun kit de développement tiers.
 Tout ce que vous saisissez reste sur votre appareil et — uniquement si vous
 activez la synchronisation iCloud — dans votre propre compte iCloud privé,
-auquel nous n'avons pas accès.
+auquel nous n'avons pas accès. La seule requête réseau que Milli effectue
+d'elle-même est une vérification auprès de l'App Store d'Apple pour savoir si une
+version plus récente de l'application existe, et elle ne contient aucune de vos
+données.
 
 ## Qui nous sommes
 
@@ -35,11 +38,13 @@ Nous ne les recevons jamais.
 | Paramètres et préférences de l'application | Sur votre appareil | Non |
 | Mots que Milli apprend de vos corrections dans le chat | Sur votre appareil | Non |
 | Transactions saisies sur Apple Watch | Sur votre Apple Watch, puis sur votre iPhone | Non |
+| La dernière version de Milli indiquée par l'App Store | Sur votre appareil | Non |
 
 Nous ne collectons, ne transmettons, ne vendons, ne louons ni ne partageons rien
 de tout cela, car l'application n'a aucune capacité à l'envoyer où que ce soit.
-Milli n'effectue aucune requête réseau vers un serveur exploité par nous ou par
-un tiers.
+Milli n'effectue aucune requête réseau vers un serveur exploité par nous. La
+seule requête qu'elle effectue — la vérification des mises à jour décrite
+ci-dessous — est adressée à Apple et ne contient aucune de vos données.
 
 ## Smart Chat et intelligence sur l'appareil
 
@@ -60,6 +65,27 @@ côtés du reste de vos données, et ne sont jamais transmises. Vous pouvez les
 consulter, et en supprimer n'importe laquelle, dans l'application. Milli n'utilise
 pas ce que vous saisissez, ni rien d'autre que vous entrez, pour entraîner un
 quelconque modèle d'apprentissage automatique.
+
+## Vérification des mises à jour
+
+Au plus une fois par jour, lorsque vous ouvrez Milli, l'application demande au
+service public de recherche de l'App Store d'Apple (`itunes.apple.com`) quelle
+version de Milli est actuellement disponible. La requête ne contient que
+l'identifiant App Store de Milli — aucun compte, aucun identifiant d'appareil et
+rien de ce que vous avez saisi. La réponse d'Apple est un numéro de version.
+
+Si cette version est plus récente que celle que vous utilisez, les réglages de
+Milli affichent « Version … disponible » avec un lien vers l'App Store, et un
+petit point apparaît sur le bouton des réglages jusqu'à ce que vous les ouvriez.
+Milli conserve le numéro de version reçu, ainsi que la date de la dernière
+vérification, uniquement sur votre appareil.
+
+Comme toute connexion à Internet, la requête parvient à Apple depuis l'adresse
+réseau de votre appareil, et Apple la traite conformément à la
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Rien concernant la
+requête ou sa réponse ne nous est envoyé. Si votre appareil est hors ligne, la
+vérification n'a tout simplement pas lieu et sera retentée plus tard ; le reste
+de l'application n'est pas affecté.
 
 ## Synchronisation iCloud (facultative)
 
@@ -146,6 +172,17 @@ Si vous activez les rappels pour les paiements récurrents, Milli programme des
 **notifications locales** sur votre appareil. Celles-ci sont générées sur
 l'appareil par iOS. Aucun serveur de notification push n'est impliqué et aucun
 contenu de rappel ne quitte votre appareil.
+
+Une fois les notifications autorisées, Milli programme aussi deux rappels discrets
+pour vous aider à garder vos comptes à jour : l'un si vous n'avez pas ouvert
+l'application depuis trois jours, l'autre au bout de sept. Ouvrir Milli les
+réinitialise tous les deux, de sorte que si vous l'utilisez régulièrement, vous ne
+les voyez jamais. Ce sont aussi des notifications locales, programmées sur votre
+appareil, et elles ne contiennent aucun montant, aucun solde ni aucun autre détail
+financier, car les notifications peuvent s'afficher sur votre écran verrouillé.
+Milli ne demande jamais l'autorisation d'envoyer des notifications uniquement pour
+ces rappels. Vous pouvez désactiver toutes les notifications de Milli à tout moment
+dans **Réglages → Notifications → Milli** sur votre appareil.
 
 ## Achats
 

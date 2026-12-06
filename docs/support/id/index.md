@@ -1,6 +1,6 @@
 # Dukungan Milli
 
-**Terakhir diperbarui:** 3 Oktober 2026
+**Terakhir diperbarui:** 6 Desember 2026
 
 Milli adalah pelacak keuangan pribadi yang privat dan mengutamakan akses
 offline, untuk iPhone dan Apple Watch.
@@ -62,7 +62,9 @@ menerbitkan pengembalian dana sendiri. Ajukan permintaan di
 Ya. Milli tidak memiliki server, analitik, iklan, atau SDK pihak ketiga. Data
 Anda tetap di perangkat Anda, dan — hanya jika Anda mengaktifkan sinkronisasi
 iCloud — di akun iCloud pribadi Anda sendiri, yang tidak dapat kami akses.
-Lihat [Kebijakan Privasi](../../privacy/id/) untuk detail lengkap.
+Satu-satunya hal yang ditanyakan Milli ke internet adalah apakah ada versi yang
+lebih baru di App Store, dan pemeriksaan itu tidak membawa data Anda sama
+sekali. Lihat [Kebijakan Privasi](../../privacy/id/) untuk detail lengkap.
 
 ### Bagaimana cara kerja Smart Chat?
 
@@ -79,6 +81,43 @@ Ketuk pesan tersebut dan pilih kategori yang benar. Milli mengingat pilihan Anda
 dan mengarsipkan kata itu dengan cara yang sama di lain waktu, sehingga
 kesalahan sesekali tidak menetap. Anda dapat meninjau kata-kata yang telah
 dipelajari Milli, dan menghapus salah satunya, di pengaturan aplikasi.
+
+### Bagaimana cara mengubah jumlah satu pembayaran berulang?
+
+Terkadang tagihan datang sedikit lebih tinggi atau lebih rendah dari biasanya.
+Buka halaman **Berulang**, pilih **Dibayar** di jadwal pembayaran, lalu ketuk
+pembayaran tersebut. Ketuk tagihan yang ingin Anda ubah, masukkan jumlah yang
+benar-benar Anda bayar, lalu simpan.
+
+Hanya tagihan itu yang berubah. Pembayaran berulang tetap memakai jumlah
+biasanya untuk tagihan berikutnya, dan total di halaman tersebut menggunakan
+jumlah yang Anda masukkan. Ikon pensil menandai setiap tagihan yang telah Anda
+sesuaikan.
+
+### Pengaturan menyatakan versi baru tersedia
+
+Milli memeriksa App Store sekali sehari untuk mencari versi yang lebih baru.
+Jika ada, sebuah titik kecil muncul di tombol pengaturan, dan pengaturan
+menampilkan banner bertuliskan "Versi … tersedia" dengan tombol **Perbarui**
+yang membuka App Store. Titik itu hilang setelah Anda membuka pengaturan, dan
+Anda dapat menutup banner dengan tanda ×-nya; baris yang sama tetap ada di
+informasi versi di bagian bawah pengaturan. Semuanya hilang dengan sendirinya
+setelah Anda memasang pembaruan.
+
+Pemeriksaan ini tidak mengirimkan apa pun selain ID App Store milik Milli
+sendiri — tidak ada data Anda sama sekali.
+
+### Saya menerima notifikasi yang meminta saya membuka Milli
+
+Jika notifikasi Milli aktif, Milli mengirimkan pengingat ringan saat Anda belum
+membuka aplikasi selama tiga hari, dan satu lagi setelah tujuh hari, agar
+catatan Anda tidak tertinggal. Membuka Milli akan mengatur ulang keduanya, jadi
+jika Anda menggunakannya secara rutin, Anda tidak akan pernah melihatnya.
+Pengingat ini tidak pernah menampilkan jumlah atau saldo.
+
+Untuk menghentikannya, nonaktifkan notifikasi untuk Milli di **Pengaturan →
+Notifikasi → Milli** di iPhone Anda. Ini juga menghentikan pengingat untuk
+pembayaran berulang.
 
 ### Data saya tidak tersinkronkan antar perangkat
 
@@ -111,8 +150,8 @@ Anda akan diminta untuk mengautentikasi satu kali sebelum perubahan berlaku.
 
 ### Nilai tukar terlihat salah
 
-Milli tidak mengambil kurs secara langsung — aplikasi ini memang sama sekali
-tidak membuat permintaan jaringan. Nilai tukar adalah yang Anda masukkan
+Milli tidak mengambil kurs secara langsung — sesuai rancangannya, data keuangan
+Anda tidak pernah melewati jaringan. Nilai tukar adalah yang Anda masukkan
 sendiri, sehingga Anda dapat memperbaruinya di pengaturan kapan pun Anda mau.
 
 ### Saya menemukan bug / saya punya permintaan fitur

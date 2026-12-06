@@ -1,14 +1,16 @@
 # Privacy Policy for Milli
 
 **Effective date:** 1 August 2026
-**Last updated:** 3 October 2026
+**Last updated:** 6 December 2026
 
 ## The short version
 
 Milli does not collect your data. There is no Milli server, no analytics, no
 advertising, no tracking, and no third-party SDKs. Everything you enter stays on
 your device, and — only if you turn on iCloud sync — in your own private iCloud
-account, which we cannot access.
+account, which we cannot access. The only network request Milli makes on its own is
+a check with Apple's App Store for a newer version of the app, and it carries none of
+your data.
 
 ## Who we are
 
@@ -33,10 +35,12 @@ device in a local database. We never receive it.
 | App settings and preferences | On your device | No |
 | Words Milli learns from your chat corrections | On your device | No |
 | Transactions you enter on Apple Watch | On your Apple Watch, then on your iPhone | No |
+| The latest Milli version the App Store reported | On your device | No |
 
 We do not collect, transmit, sell, rent, or share any of it, because the app has
 no capability to send it anywhere. Milli makes no network requests to any server
-operated by us or by any third party.
+operated by us. The one request it makes at all — the update check described
+below — goes to Apple and contains none of your data.
 
 ## Smart Chat and on-device intelligence
 
@@ -55,6 +59,24 @@ stored on your device only, alongside the rest of your data, and are never
 transmitted. You can review them, and remove any of them, in the app. Milli does
 not use what you type, or anything else you enter, to train any machine-learning
 model.
+
+## Checking for updates
+
+At most once a day, when you open Milli, the app asks Apple's public App Store
+lookup service (`itunes.apple.com`) which version of Milli is currently available.
+The request contains only Milli's own App Store ID — no account, no device
+identifier, and nothing you have entered. Apple's reply is a version number.
+
+If that version is newer than the one you are running, Milli's settings show
+"Version … available" with a link to the App Store, and a small dot appears on the
+settings button until you open the settings. Milli stores the version number it was
+told, and the date of the last check, on your device only.
+
+Like any connection to the internet, the request reaches Apple from your device's
+network address, and Apple handles it under the
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Nothing about the
+request or its answer is sent to us. If your device is offline, the check simply
+does not happen and is tried again later; the rest of the app is unaffected.
 
 ## iCloud sync (optional)
 
@@ -128,6 +150,15 @@ library in the background.
 If you enable reminders for recurring payments, Milli schedules **local
 notifications** on your device. These are generated on-device by iOS. No push
 server is involved and no reminder content leaves your device.
+
+Once notifications are allowed, Milli also schedules two gentle reminders to keep
+your records up to date: one if you have not opened the app for three days, and one
+after seven. Opening Milli resets both, so if you use it regularly you never see
+them. They are local notifications too, scheduled on your device, and they contain
+no amounts, balances, or other financial details, because notifications can appear
+on your lock screen. Milli never asks for notification permission just for these
+reminders. You can turn off all of Milli's notifications at any time in
+**Settings → Notifications → Milli** on your device.
 
 ## Purchases
 

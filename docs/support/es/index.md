@@ -1,6 +1,6 @@
 # Soporte de Milli
 
-**Última actualización:** 3 de octubre de 2026
+**Última actualización:** 6 de diciembre de 2026
 
 Milli es un rastreador de finanzas personales privado y sin conexión, para
 iPhone y Apple Watch.
@@ -62,7 +62,8 @@ emitir reembolsos. Solicita uno en
 Sí. Milli no tiene servidor, ni análisis, ni publicidad, ni SDK de terceros.
 Tus datos permanecen en tu dispositivo y — solo si activas la sincronización
 con iCloud — en tu propia cuenta privada de iCloud, a la que no podemos
-acceder. Consulta la
+acceder. Lo único que Milli pregunta a internet es si hay una versión más reciente
+en la App Store, y esa comprobación no contiene ninguno de tus datos. Consulta la
 [Política de Privacidad](../../privacy/es/) para más detalles.
 
 ### ¿Cómo funciona el Smart Chat?
@@ -80,6 +81,41 @@ Toca el mensaje y elige la categoría correcta. Milli recuerda tu elección y
 archiva esa palabra de la misma forma la próxima vez, de modo que un error
 puntual no se queda fijo. Puedes consultar las palabras que Milli ha
 aprendido, y eliminar cualquiera de ellas, en los ajustes de la app.
+
+### ¿Cómo cambio el importe de un solo pago recurrente?
+
+A veces una factura llega un poco más alta o más baja de lo habitual. Abre la
+página **Recurrentes**, elige **Pagado** en el calendario de pagos y toca el
+pago. Toca el cargo que quieras cambiar, introduce el importe que pagaste
+realmente y guarda.
+
+Solo cambia ese cargo. El pago recurrente mantiene su importe habitual para los
+cargos futuros, y los totales de la página usan el importe que introdujiste. Un
+icono de lápiz marca cualquier cargo que hayas ajustado.
+
+### Los ajustes dicen que hay una nueva versión disponible
+
+Milli comprueba una vez al día si hay una versión más reciente en la App Store.
+Cuando la hay, aparece un pequeño punto en el botón de ajustes, y los ajustes
+muestran un aviso que dice "Versión … disponible" con un botón **Actualizar** que
+abre la App Store. El punto desaparece en cuanto has abierto los ajustes, y puedes
+cerrar el aviso con su ×; la misma línea se mantiene en la información de la
+versión al final de los ajustes. Todo ello desaparece por sí solo en cuanto
+instalas la actualización.
+
+La comprobación no envía nada más que el identificador de Milli en la App Store —
+ninguno de tus datos.
+
+### Recibí una notificación que me pide abrir Milli
+
+Si las notificaciones de Milli están activadas, la app envía un recordatorio
+discreto cuando no has abierto la app en tres días, y otro a los siete, para que
+tus registros no se queden atrás. Abrir Milli reinicia ambos, así que si la usas
+con regularidad nunca los verás. Nunca muestran importes ni saldos.
+
+Para detenerlos, desactiva las notificaciones de Milli en **Ajustes →
+Notificaciones → Milli** en tu iPhone. Eso también detiene los recordatorios de
+los pagos recurrentes.
 
 ### Mis datos no se sincronizan entre dispositivos
 
@@ -114,8 +150,8 @@ surta efecto.
 
 ### Los tipos de cambio parecen incorrectos
 
-Milli no obtiene tipos de cambio en tiempo real — por diseño, no realiza
-ninguna solicitud de red. Los tipos de cambio son los que tú mismo
+Milli no obtiene tipos de cambio en tiempo real — por diseño, tus datos
+financieros nunca pasan por la red. Los tipos de cambio son los que tú mismo
 introduces, así que puedes actualizarlos en los ajustes cuando quieras.
 
 ### Encontré un error / tengo una solicitud de función

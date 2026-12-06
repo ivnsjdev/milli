@@ -1,6 +1,6 @@
 # Assistenza Milli
 
-**Ultimo aggiornamento:** 3 ottobre 2026
+**Ultimo aggiornamento:** 6 dicembre 2026
 
 Milli è un'app privata e offline-first per il monitoraggio delle finanze
 personali su iPhone e Apple Watch.
@@ -60,7 +60,9 @@ rimborsi noi stessi. Richiedine uno su
 Sì. Milli non ha server, non fa analisi, non ha pubblicità e non usa SDK di
 terze parti. I tuoi dati restano sul tuo dispositivo e — solo se attivi la
 sincronizzazione iCloud — nel tuo account iCloud privato, a cui non possiamo
-accedere. Consulta l'
+accedere. L'unica cosa che Milli chiede a internet è se sull'App Store c'è una
+versione più recente, e quel controllo non contiene nessuno dei tuoi dati.
+Consulta l'
 [Informativa sulla privacy](../../privacy/it/) per tutti i dettagli.
 
 ### Come funziona lo Smart Chat?
@@ -78,6 +80,41 @@ Tocca il messaggio e scegli la categoria giusta. Milli ricorda la tua scelta
 e classifica quella parola allo stesso modo la volta successiva, così un
 errore occasionale non resta. Puoi consultare le parole che Milli ha
 imparato, ed eliminarne una qualsiasi, nelle impostazioni dell'app.
+
+### Come modifico l'importo di un singolo pagamento ricorrente?
+
+A volte una bolletta arriva un po' più alta o più bassa del solito. Apri la
+pagina **Ricorrente**, scegli **Pagati** nel calendario dei pagamenti e tocca il
+pagamento. Tocca l'addebito che vuoi modificare, inserisci l'importo che hai
+effettivamente pagato e salva.
+
+Cambia solo quell'addebito. Il pagamento ricorrente mantiene il suo importo
+abituale per gli addebiti futuri, e i totali della pagina usano l'importo che hai
+inserito. Un'icona a forma di matita contrassegna ogni addebito che hai
+modificato.
+
+### Le impostazioni dicono che è disponibile una nuova versione
+
+Milli controlla una volta al giorno se sull'App Store c'è una versione più
+recente. Quando c'è, un piccolo punto compare sul pulsante delle impostazioni, e
+le impostazioni mostrano un banner con la scritta "Versione … disponibile" e un
+pulsante **Aggiorna** che apre l'App Store. Il punto scompare dopo che hai aperto
+le impostazioni, e puoi chiudere il banner con la sua ×; la stessa riga resta
+nelle informazioni sulla versione in fondo alle impostazioni. Tutto scompare da
+solo una volta installato l'aggiornamento.
+
+Il controllo non invia altro che l'ID App Store di Milli — nessuno dei tuoi dati.
+
+### Ho ricevuto una notifica che mi chiede di aprire Milli
+
+Se le notifiche di Milli sono attive, l'app invia un promemoria discreto quando
+non la apri da tre giorni, e un altro dopo sette, così i tuoi registri non restano
+indietro. Aprire Milli li azzera entrambi, quindi usandola regolarmente non li
+vedi mai. Non mostrano mai importi o saldi.
+
+Per interromperli, disattiva le notifiche di Milli in **Impostazioni → Notifiche →
+Milli** sul tuo iPhone. In questo modo si interrompono anche i promemoria per i
+pagamenti ricorrenti.
 
 ### I miei dati non si sincronizzano tra i dispositivi
 
@@ -112,8 +149,8 @@ abbia effetto.
 
 ### I tassi di cambio sembrano sbagliati
 
-Milli non recupera tassi in tempo reale — per progettazione non effettua
-alcuna richiesta di rete. I tassi di cambio sono quelli che inserisci tu
+Milli non recupera tassi in tempo reale — per progettazione i tuoi dati
+finanziari non passano mai attraverso la rete. I tassi di cambio sono quelli che inserisci tu
 stesso, quindi puoi aggiornarli nelle impostazioni quando vuoi.
 
 ### Ho trovato un bug / ho una richiesta di funzionalità

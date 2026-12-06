@@ -1,7 +1,7 @@
 # Kebijakan Privasi Milli
 
 **Tanggal berlaku:** 1 Agustus 2026
-**Terakhir diperbarui:** 3 Oktober 2026
+**Terakhir diperbarui:** 6 Desember 2026
 
 ## Versi singkat
 
@@ -9,7 +9,9 @@ Milli tidak mengumpulkan data Anda. Tidak ada server Milli, tidak ada analitik,
 tidak ada iklan, tidak ada pelacakan, dan tidak ada SDK pihak ketiga. Semua yang
 Anda masukkan tetap di perangkat Anda, dan — hanya jika Anda mengaktifkan
 sinkronisasi iCloud — di akun iCloud pribadi Anda sendiri, yang tidak dapat kami
-akses.
+akses. Satu-satunya permintaan jaringan yang dibuat Milli dengan sendirinya
+adalah pemeriksaan ke App Store milik Apple untuk mencari versi aplikasi yang
+lebih baru, dan permintaan itu tidak membawa data Anda sama sekali.
 
 ## Siapa kami
 
@@ -34,11 +36,14 @@ perangkat Anda dalam database lokal. Kami tidak pernah menerimanya.
 | Pengaturan dan preferensi aplikasi | Di perangkat Anda | Tidak |
 | Kata-kata yang dipelajari Milli dari koreksi obrolan Anda | Di perangkat Anda | Tidak |
 | Transaksi yang Anda masukkan di Apple Watch | Di Apple Watch Anda, lalu di iPhone Anda | Tidak |
+| Versi Milli terbaru yang dilaporkan App Store | Di perangkat Anda | Tidak |
 
 Kami tidak mengumpulkan, mengirimkan, menjual, menyewakan, atau membagikan salah
 satu di antaranya, karena aplikasi ini tidak memiliki kemampuan untuk
 mengirimkannya ke mana pun. Milli tidak membuat permintaan jaringan ke server
-mana pun yang dioperasikan oleh kami atau pihak ketiga mana pun.
+mana pun yang dioperasikan oleh kami. Satu-satunya permintaan yang dibuatnya —
+pemeriksaan pembaruan yang dijelaskan di bawah — dikirim ke Apple dan tidak
+berisi data Anda sama sekali.
 
 ## Smart Chat dan kecerdasan di perangkat
 
@@ -59,6 +64,27 @@ Anda, bersama data Anda yang lain, dan tidak pernah dikirimkan. Anda dapat
 meninjaunya, dan menghapus salah satunya, di aplikasi. Milli tidak menggunakan
 apa yang Anda ketik, atau apa pun yang Anda masukkan, untuk melatih model
 pembelajaran mesin apa pun.
+
+## Memeriksa pembaruan
+
+Paling banyak sekali sehari, saat Anda membuka Milli, aplikasi ini menanyakan
+kepada layanan pencarian App Store publik milik Apple (`itunes.apple.com`) versi
+Milli mana yang saat ini tersedia. Permintaan ini hanya berisi ID App Store
+milik Milli sendiri — tanpa akun, tanpa pengenal perangkat, dan tanpa apa pun
+yang telah Anda masukkan. Balasan Apple berupa nomor versi.
+
+Jika versi tersebut lebih baru daripada yang sedang Anda gunakan, pengaturan
+Milli menampilkan "Versi … tersedia" beserta tautan ke App Store, dan sebuah
+titik kecil muncul di tombol pengaturan hingga Anda membuka pengaturan. Milli
+menyimpan nomor versi yang diberitahukan kepadanya, serta tanggal pemeriksaan
+terakhir, hanya di perangkat Anda.
+
+Seperti koneksi apa pun ke internet, permintaan ini sampai ke Apple dari alamat
+jaringan perangkat Anda, dan Apple menanganinya berdasarkan
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Tidak ada apa pun
+tentang permintaan atau jawabannya yang dikirim kepada kami. Jika perangkat Anda
+sedang offline, pemeriksaan tidak dilakukan dan akan dicoba lagi nanti; bagian
+lain aplikasi tidak terpengaruh.
 
 ## Sinkronisasi iCloud (opsional)
 
@@ -140,6 +166,17 @@ Jika Anda mengaktifkan pengingat untuk pembayaran berulang, Milli menjadwalkan
 **notifikasi lokal** di perangkat Anda. Notifikasi ini dibuat di perangkat oleh
 iOS. Tidak ada server push yang terlibat dan tidak ada konten pengingat yang
 keluar dari perangkat Anda.
+
+Setelah notifikasi diizinkan, Milli juga menjadwalkan dua pengingat ringan agar
+catatan Anda tetap mutakhir: satu jika Anda belum membuka aplikasi selama tiga
+hari, dan satu lagi setelah tujuh hari. Membuka Milli akan mengatur ulang
+keduanya, jadi jika Anda menggunakannya secara rutin, Anda tidak akan pernah
+melihatnya. Pengingat ini juga merupakan notifikasi lokal yang dijadwalkan di
+perangkat Anda, dan tidak berisi jumlah, saldo, atau detail keuangan lainnya,
+karena notifikasi dapat muncul di layar terkunci Anda. Milli tidak pernah
+meminta izin notifikasi hanya untuk pengingat ini. Anda dapat menonaktifkan
+semua notifikasi Milli kapan saja di **Pengaturan → Notifikasi → Milli** pada
+perangkat Anda.
 
 ## Pembelian
 

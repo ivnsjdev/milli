@@ -1,14 +1,16 @@
 # Zásady ochrany osobních údajů pro Milli
 
 **Datum účinnosti:** 1. srpna 2026
-**Poslední aktualizace:** 3. října 2026
+**Poslední aktualizace:** 6. prosince 2026
 
 ## Stručná verze
 
 Milli neshromažďuje vaše údaje. Neexistuje žádný server Milli, žádná analytika, žádná
 reklama, žádné sledování a žádné SDK třetích stran. Vše, co zadáte, zůstává ve vašem
 zařízení a — pouze pokud zapnete synchronizaci s iCloud — ve vašem vlastním soukromém
-účtu iCloud, ke kterému nemáme přístup.
+účtu iCloud, ke kterému nemáme přístup. Jediný síťový požadavek, který Milli
+provádí samo od sebe, je dotaz do App Store od Apple, zda existuje novější verze
+aplikace, a neobsahuje žádné vaše údaje.
 
 ## Kdo jsme
 
@@ -33,10 +35,13 @@ zařízení v místní databázi. Nikdy je nezískáváme.
 | Nastavení a předvolby aplikace | Ve vašem zařízení | Ne |
 | Slova, která se Milli naučí z vašich oprav v chatu | Ve vašem zařízení | Ne |
 | Transakce, které zadáte na Apple Watch | Na vašich Apple Watch, poté na vašem iPhonu | Ne |
+| Nejnovější verze Milli, kterou ohlásil App Store | Ve vašem zařízení | Ne |
 
 Nic z toho neshromažďujeme, nepřenášíme, neprodáváme, nepronajímáme ani nesdílíme,
 protože aplikace nemá žádnou možnost cokoli kamkoli odeslat. Milli neprovádí žádné
-síťové požadavky na žádný server provozovaný námi ani třetí stranou.
+síťové požadavky na žádný server provozovaný námi. Jediný požadavek, který vůbec
+provádí — kontrola aktualizací popsaná níže — směřuje k Apple a neobsahuje žádné
+vaše údaje.
 
 ## Smart Chat a inteligence v zařízení
 
@@ -56,6 +61,25 @@ mezi slovem a kategorií se ukládají pouze ve vašem zařízení, vedle zbytku
 dat, a nikdy se nepřenášejí. Můžete je zkontrolovat a kterékoli z nich odstranit
 přímo v aplikaci. Milli nepoužívá to, co píšete, ani nic jiného, co zadáte,
 k trénování jakéhokoli modelu strojového učení.
+
+## Kontrola aktualizací
+
+Nejvýše jednou denně, když otevřete Milli, se aplikace zeptá veřejné vyhledávací
+služby App Store od Apple (`itunes.apple.com`), která verze Milli je aktuálně
+k dispozici. Požadavek obsahuje pouze vlastní identifikátor Milli v App Store —
+žádný účet, žádný identifikátor zařízení a nic z toho, co jste zadali. Odpovědí
+Apple je číslo verze.
+
+Pokud je tato verze novější než ta, kterou používáte, nastavení Milli zobrazí
+„K dispozici je verze …“ s odkazem na App Store a na tlačítku nastavení se objeví
+malá tečka, dokud nastavení neotevřete. Milli ukládá sdělené číslo verze a datum
+poslední kontroly pouze ve vašem zařízení.
+
+Stejně jako každé připojení k internetu i tento požadavek dorazí k Apple ze síťové
+adresy vašeho zařízení a Apple jej zpracovává podle dokumentu
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Nic o požadavku ani
+o odpovědi na něj se nám neodesílá. Pokud je vaše zařízení offline, kontrola se
+prostě neprovede a zkusí se znovu později; zbytek aplikace tím není ovlivněn.
 
 ## Synchronizace s iCloud (volitelná)
 
@@ -128,6 +152,15 @@ fotografie a nepřistupuje k vaší knihovně na pozadí.
 Pokud zapnete připomenutí pro opakované platby, Milli naplánuje **místní oznámení**
 ve vašem zařízení. Ta jsou generována přímo v zařízení systémem iOS. Nezapojuje se
 žádný push server a žádný obsah připomenutí neopouští vaše zařízení.
+
+Jakmile jsou oznámení povolena, Milli naplánuje také dvě nenápadná připomenutí,
+aby vaše záznamy zůstaly aktuální: jedno, pokud jste aplikaci tři dny neotevřeli,
+a druhé po sedmi. Otevření Milli obě vynuluje, takže pokud aplikaci používáte
+pravidelně, nikdy je neuvidíte. I to jsou místní oznámení naplánovaná ve vašem
+zařízení a neobsahují žádné částky, zůstatky ani jiné finanční údaje, protože
+oznámení se mohou zobrazit na zamčené obrazovce. Milli nikdy nežádá o povolení
+oznámení jen kvůli těmto připomenutím. Všechna oznámení Milli můžete kdykoli
+vypnout v **Nastavení → Oznámení → Milli** ve vašem zařízení.
 
 ## Nákupy
 

@@ -1,6 +1,6 @@
 # Milli Support
 
-**Last updated:** 3 October 2026
+**Last updated:** 6 December 2026
 
 Milli is a private, offline-first personal finance tracker for iPhone and Apple Watch.
 
@@ -50,8 +50,9 @@ Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
 
 Yes. Milli has no server, no analytics, no ads, and no third-party SDKs. Your
 data stays on your device, and — only if you turn on iCloud sync — in your own
-private iCloud account, which we cannot access. See the
-[Privacy Policy](../privacy/) for full detail.
+private iCloud account, which we cannot access. The only thing Milli asks the
+internet is whether a newer version is on the App Store, and that check carries none
+of your data. See the [Privacy Policy](../privacy/) for full detail.
 
 ### How does Smart Chat work?
 
@@ -66,6 +67,37 @@ messages to try it, and Premium removes the limit.
 Tap the message and pick the right category. Milli remembers your choice and files
 that word the same way next time, so a one-off mistake does not stick. You can
 review the words Milli has learned, and remove any of them, in the app's settings.
+
+### How do I change the amount of one recurring payment?
+
+Sometimes a bill comes in a little higher or lower than usual. Open the
+**Recurring** page, choose **Paid** in the payment schedule, and tap the payment.
+Tap the charge you want to change, enter the amount you actually paid, and save.
+
+Only that one charge changes. The recurring payment keeps its usual amount for
+future charges, and the page's totals use the amount you entered. A pencil icon
+marks any charge you have adjusted.
+
+### Settings says a new version is available
+
+Milli checks the App Store once a day for a newer version. When there is one, a
+small dot appears on the settings button, and the settings show a banner reading
+"Version … available" with an **Update** button that opens the App Store. The dot
+goes away once you have opened the settings, and you can close the banner with its
+×; the same line stays in the version information at the bottom of the settings.
+All of it disappears by itself once you install the update.
+
+The check sends nothing but Milli's own App Store ID — none of your data.
+
+### I got a notification asking me to open Milli
+
+If Milli's notifications are on, it sends a gentle reminder when you have not
+opened the app for three days, and another after seven, so your records do not fall
+behind. Opening Milli resets both, so regular use means you never see them. They
+never show amounts or balances.
+
+To stop them, turn off notifications for Milli in **Settings → Notifications →
+Milli** on your iPhone. That also stops reminders for recurring payments.
 
 ### My data is not syncing between devices
 
@@ -97,9 +129,9 @@ be asked to authenticate once before the change takes effect.
 
 ### Exchange rates look wrong
 
-Milli does not fetch live rates — it makes no network requests at all, by design.
-Exchange rates are the ones you enter yourself, so you can update them in settings
-whenever you want.
+Milli does not fetch live rates — your financial data never goes over the
+network, by design. Exchange rates are the ones you enter yourself, so you can update
+them in settings whenever you want.
 
 ### I found a bug / I have a feature request
 

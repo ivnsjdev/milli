@@ -1,6 +1,6 @@
 # Milli Support
 
-**Sidst opdateret:** 3. oktober 2026
+**Sidst opdateret:** 6. december 2026
 
 Milli er en privat, offline-første personlig økonomi tracker til iPhone og Apple Watch.
 
@@ -45,7 +45,10 @@ Køb håndteres udelukkende af Apple, så vi kan ikke selv udstede refusion. Anm
 
 ### Er mine økonomiske data private?
 
-Ja. Milli har ingen server, ingen analyser, ingen annoncer og ingen tredjeparts-SDK'er. Dine data forbliver på din enhed, og - kun hvis du slår iCloud-synkronisering til - på din egen private iCloud-konto, som vi ikke har adgang til. Se [privatlivspolitikken](../../privacy/da/) for at få alle detaljer.
+Ja. Milli har ingen server, ingen analyser, ingen annoncer og ingen tredjeparts-SDK'er. Dine data forbliver på din enhed, og - kun hvis du slår iCloud-synkronisering til - på din egen private iCloud-konto, som vi ikke har adgang til.
+Det eneste, Milli spørger internettet om, er, om der findes en nyere version i App
+Store, og det tjek indeholder ingen af dine data. Se
+[privatlivspolitikken](../../privacy/da/) for at få alle detaljer.
 
 ### Hvordan fungerer Smart Chat?
 
@@ -54,6 +57,37 @@ Smart Chat lader dig registrere en transaktion ved at skrive den, som du ville s
 ### Milli indordnede en note under den forkerte kategori
 
 Tryk på beskeden, og vælg den rigtige kategori. Milli husker dit valg og indordner det ord på samme måde næste gang, så en enkeltstående fejl ikke bliver hængende. Du kan gennemgå de ord, Milli har lært, og fjerne enhver af dem, i appens indstillinger.
+
+### Hvordan ændrer jeg beløbet for én tilbagevendende betaling?
+
+Nogle gange er en regning lidt højere eller lavere end normalt. Åbn siden **Fast**, vælg
+**Betalt** i betalingsplanen, og tryk på betalingen. Tryk på den opkrævning, du vil
+ændre, indtast det beløb, du faktisk betalte, og gem.
+
+Kun den ene opkrævning ændres. Den tilbagevendende betaling beholder sit normale beløb
+for fremtidige opkrævninger, og sidens totaler bruger det beløb, du indtastede. Et
+blyantikon markerer hver opkrævning, du har justeret.
+
+### Indstillingerne siger, at en ny version er tilgængelig
+
+Milli tjekker App Store én gang om dagen for en nyere version. Når der er en, vises en
+lille prik på indstillingsknappen, og indstillingerne viser et banner med teksten
+"Version … er tilgængelig" og en **Opdater**-knap, der åbner App Store. Prikken
+forsvinder, når du har åbnet indstillingerne, og du kan lukke banneret med dets ×; den
+samme linje bliver stående i versionsoplysningerne nederst i indstillingerne. Det hele
+forsvinder af sig selv, når du installerer opdateringen.
+
+Tjekket sender intet andet end Millis eget App Store-id — ingen af dine data.
+
+### Jeg fik en meddelelse, der bad mig åbne Milli
+
+Hvis Millis meddelelser er slået til, sender appen en venlig påmindelse, når du ikke har
+åbnet den i tre dage, og endnu en efter syv, så dine registreringer ikke kommer bagud.
+Når du åbner Milli, nulstilles begge, så ved jævnlig brug ser du dem aldrig. De viser
+aldrig beløb eller saldi.
+
+For at stoppe dem skal du slå meddelelser for Milli fra i **Settings → Notifikationer →
+Milli** på din iPhone. Det stopper også påmindelser om tilbagevendende betalinger.
 
 ### Mine data synkroniseres ikke mellem enheder
 
@@ -80,7 +114,7 @@ Ja. Milli kører på iPad såvel som iPhone. Den bruger det samme enkle, fokuser
 
 ### Valutakurser ser forkerte ud
 
-Milli henter ikke live-priser - den foretager ingen netværksanmodninger overhovedet, designmæssigt. Valutakurser er dem, du selv indtaster, så du kan opdatere dem i indstillingerne, når du vil.
+Milli henter ikke live-priser - dine økonomiske data sendes aldrig over netværket, designmæssigt. Valutakurser er dem, du selv indtaster, så du kan opdatere dem i indstillingerne, når du vil.
 
 ### Jeg fandt en fejl / Jeg har en funktionsanmodning
 

@@ -1,16 +1,16 @@
 # Az Milli adatvédelmi szabályzata
 
-**Hatálybalépés dátuma:** 2026. augusztus 1. **Utolsó frissítés:** 2026. október 3.
+**Hatálybalépés dátuma:** 2026. augusztus 1. **Utolsó frissítés:** 2026. december 6.
 
 ## A rövid változat
 
-Az Milli nem gyűjti az Ön adatait. Nincs Milli szerver, nincs elemzés, nincs reklám, nincs nyomon követés, és nincsenek harmadik féltől származó SDK-k. Minden, amit beír, az eszközén marad, és – csak ha bekapcsolja az iCloud szinkronizálást – a saját privát iCloud fiókjában, amelyhez nem tudunk hozzáférni.
+Az Milli nem gyűjti az Ön adatait. Nincs Milli szerver, nincs elemzés, nincs reklám, nincs nyomon követés, és nincsenek harmadik féltől származó SDK-k. Minden, amit beír, az eszközén marad, és – csak ha bekapcsolja az iCloud szinkronizálást – a saját privát iCloud fiókjában, amelyhez nem tudunk hozzáférni. Az egyetlen hálózati kérés, amelyet Milli magától indít, egy ellenőrzés az Apple App Store-jánál, hogy elérhető-e az alkalmazás újabb verziója, és ez a kérés az Ön egyetlen adatát sem tartalmazza.
 
 ## Kik vagyunk
 
 Az Milli-et ("az alkalmazás") a **IVAN CAYABYAB** ("mi", "mi") fejlesztette ki.
 
-Ha bármilyen kérdése van a szabályzattal vagy az Ön adataival kapcsolatban, lépjen kapcsolatba velünk a **ivnsjdev@gmail.com** telefonszámon.
+Ha bármilyen kérdése van a szabályzattal vagy az Ön adataival kapcsolatban, lépjen kapcsolatba velünk az **ivnsjdev@gmail.com** e-mail-címen.
 
 ## Mit és hol tárol az Milli
 
@@ -26,9 +26,10 @@ Az Milli egy személyes pénzügyi alkalmazás. A megadott információkat a ké
 | Profilkép | Az Ön készülékén | Nem |
 | Alkalmazásbeállítások és -beállítások | Az Ön készülékén | Nem |
 | A chat-javításaiból Milli által megtanult szavak | Az Ön készülékén | Nem |
-| Az Apple Watch | oldalon megadott tranzakciók Az Apple Watch, majd az iPhone | Nem |
+| Az Apple Watch-on megadott tranzakciók | Az Apple Watch-on, majd az iPhone-on | Nem |
+| Az App Store által jelzett legújabb Milli-verzió | Az Ön készülékén | Nem |
 
-Nem gyűjtjük, továbbítjuk, eladjuk, béreljük vagy megosztjuk, mert az alkalmazás nem képes sehova elküldeni. Az Milli nem küld hálózati kéréseket az általunk vagy harmadik fél által üzemeltetett szerverekhez.
+Nem gyűjtjük, továbbítjuk, eladjuk, béreljük vagy megosztjuk, mert az alkalmazás nem képes sehova elküldeni. Az Milli nem küld hálózati kéréseket az általunk üzemeltetett szerverekhez. Az egyetlen kérés, amelyet egyáltalán küld – az alább leírt frissítésellenőrzés –, az Apple-hez megy, és az Ön egyetlen adatát sem tartalmazza.
 
 ## Smart Chat és az eszközön futó intelligencia
 
@@ -37,6 +38,14 @@ Milli **Smart Chat**-je lehetővé teszi, hogy egy tranzakciót egyszerű nyelve
 Mindez **az Ön eszközén** történik. Milli az Apple eszközön futó intelligenciáját és az iOS-be beépített, eszközön futó szövegfunkciókat használja, egy egyszerű, szabályalapú olvasóval mint tartalékkal, amikor ezek nem érhetők el. Nincs AI-szerver: az üzenetét az eszköz olvassa be, és az soha nem kerül elküldésre hozzánk vagy bármely harmadik félnek.
 
 Amikor kiválasztja vagy kijavítja egy jegyzet kategóriáját, Milli megjegyzi azt a szót, így ugyanaz a jegyzet legközelebb magától a megfelelő helyre kerül. Ezek a megtanult szó–kategória társítások kizárólag az Ön eszközén tárolódnak, a többi adata mellett, és soha nem kerülnek továbbításra. Megtekintheti és bármelyiket eltávolíthatja az alkalmazásban. Milli nem használja fel azt, amit begépel, sem bármi mást, amit megad, semmilyen gépi tanulási modell betanításához.
+
+## Frissítések keresése
+
+Legfeljebb naponta egyszer, amikor megnyitja az alkalmazást, Milli megkérdezi az Apple nyilvános App Store-keresőszolgáltatását (`itunes.apple.com`), hogy jelenleg melyik Milli-verzió érhető el. A kérés csak Milli saját App Store-azonosítóját tartalmazza – nincs benne fiók, eszközazonosító, sem semmi, amit Ön beírt. Az Apple válasza egy verziószám.
+
+Ha ez a verzió újabb annál, amelyet Ön használ, Milli beállításaiban megjelenik az „Elérhető a(z) … verzió” felirat egy App Store-hivatkozással, a beállítások gombján pedig egy kis pont jelenik meg, amíg meg nem nyitja a beállításokat. Milli a kapott verziószámot és az utolsó ellenőrzés dátumát csak az Ön eszközén tárolja.
+
+Mint minden internetkapcsolat esetében, a kérés az Ön eszközének hálózati címéről jut el az Apple-hez, és az Apple azt az [Apple adatvédelmi szabályzat](https://www.apple.com/legal/privacy/) szerint kezeli. Sem a kérésről, sem a válaszról nem kerül hozzánk semmi. Ha az eszköze offline, az ellenőrzés egyszerűen elmarad, és később újra megtörténik; az alkalmazás többi részét ez nem érinti.
 
 ## iCloud szinkronizálás (opcionális)
 
@@ -78,6 +87,8 @@ Az Milli csak akkor kér hozzáférést a kamerához vagy a fotókönyvtárhoz, 
 ## Értesítések
 
 Ha engedélyezi az emlékeztetőket az ismétlődő fizetésekhez, az Milli ütemezi a **helyi értesítéseket** az eszközén. Ezeket az iOS generálja az eszközön. Nincs benne push szerver, és nem hagyja el az emlékeztető tartalom az eszközt.
+
+Ha az értesítések engedélyezve vannak, Milli két kíméletes emlékeztetőt is ütemez, hogy a nyilvántartása naprakész maradjon: egyet arra az esetre, ha három napja nem nyitotta meg az alkalmazást, és egy másikat hét nap után. Milli megnyitása mindkettőt alaphelyzetbe állítja, így ha rendszeresen használja, soha nem fogja látni őket. Ezek is helyi értesítések, amelyeket Milli az Ön eszközén ütemez, és nem tartalmaznak összegeket, egyenlegeket vagy más pénzügyi részleteket, mert az értesítések megjelenhetnek a zárolási képernyőn. Milli soha nem kér értesítési engedélyt csak ezekhez az emlékeztetőkhöz. Milli összes értesítését bármikor kikapcsolhatja az eszköze **Settings → Értesítések → Milli** menüpontjában.
 
 ## Vásárlások
 

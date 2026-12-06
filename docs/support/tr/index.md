@@ -1,6 +1,6 @@
 # Milli Destek
 
-**Son güncelleme:** 3 Ekim 2026
+**Son güncelleme:** 6 Aralık 2026
 
 Milli, iPhone ve Apple Watch için özel, çevrimdışı öncelikli bir kişisel finans takip uygulamasıdır.
 
@@ -44,7 +44,7 @@ Satın almalar tamamen Apple tarafından yönetilir, bu yüzden kendimiz para ia
 
 ### Finansal verilerim özel mi?
 
-Evet. Milli'nin sunucusu, analizi, reklamı ve üçüncü taraf SDK'sı yoktur. Verileriniz cihazınızda kalır ve — yalnızca iCloud senkronizasyonunu açarsanız — bizim erişemediğimiz kendi özel iCloud hesabınızda saklanır. Tüm ayrıntılar için [Privacy Policy](../../privacy/tr/)'ye bakın.
+Evet. Milli'nin sunucusu, analizi, reklamı ve üçüncü taraf SDK'sı yoktur. Verileriniz cihazınızda kalır ve — yalnızca iCloud senkronizasyonunu açarsanız — bizim erişemediğimiz kendi özel iCloud hesabınızda saklanır. Milli'nin internete sorduğu tek şey App Store'da daha yeni bir sürüm olup olmadığıdır ve bu kontrol verilerinizin hiçbirini taşımaz. Tüm ayrıntılar için [Privacy Policy](../../privacy/tr/)'ye bakın.
 
 ### Smart Chat nasıl çalışır?
 
@@ -53,6 +53,24 @@ Smart Chat, bir işlemi tıpkı söyleyeceğiniz gibi yazarak kaydetmenizi sağl
 ### Milli bir notu yanlış kategoriye dosyaladı
 
 Mesaja dokunun ve doğru kategoriyi seçin. Milli seçiminizi hatırlar ve bir sonraki sefere o kelimeyi aynı şekilde dosyalar, böylece tek seferlik bir hata kalıcı olmaz. Milli'nin öğrendiği kelimeleri uygulamanın ayarlarında gözden geçirebilir ve herhangi birini kaldırabilirsiniz.
+
+### Tek bir yinelenen ödemenin tutarını nasıl değiştiririm?
+
+Bazen bir fatura her zamankinden biraz daha yüksek veya düşük gelir. **Düzenli** sayfasını açın, ödeme takviminde **Ödendi**'yi seçin ve ödemeye dokunun. Değiştirmek istediğiniz tahsilata dokunun, gerçekte ödediğiniz tutarı girin ve kaydedin.
+
+Yalnızca o tahsilat değişir. Yinelenen ödeme, gelecekteki tahsilatlar için olağan tutarını korur ve sayfanın toplamları girdiğiniz tutarı kullanır. Ayarladığınız her tahsilat bir kalem simgesiyle işaretlenir.
+
+### Ayarlar yeni bir sürümün mevcut olduğunu söylüyor
+
+Milli, daha yeni bir sürüm için App Store'u günde bir kez kontrol eder. Yeni bir sürüm olduğunda ayarlar düğmesinde küçük bir nokta belirir ve ayarlar, App Store'u açan bir **Güncelle** düğmesiyle birlikte "… sürümü mevcut" yazan bir şerit gösterir. Nokta, ayarları açtığınızda kaybolur ve şeridi × işaretiyle kapatabilirsiniz; aynı satır ayarların en altındaki sürüm bilgisinde kalır. Güncellemeyi yüklediğinizde bunların hepsi kendiliğinden kaybolur.
+
+Kontrol, Milli'nin kendi App Store kimliği dışında hiçbir şey göndermez — verilerinizin hiçbirini göndermez.
+
+### Milli'yi açmamı isteyen bir bildirim aldım
+
+Milli'nin bildirimleri açıksa, uygulamayı üç gündür açmadığınızda nazik bir hatırlatıcı, yedi gün sonra da bir tane daha gönderir; böylece kayıtlarınız geride kalmaz. Milli'yi açmak ikisini de sıfırlar, bu yüzden düzenli kullanımda bunları hiç görmezsiniz. Bu hatırlatıcılar asla tutar veya bakiye göstermez.
+
+Bunları durdurmak için iPhone'unuzda **Ayarlar → Bildirimler → Milli** bölümünden Milli'nin bildirimlerini kapatın. Bu, yinelenen ödemelerin hatırlatıcılarını da durdurur.
 
 ### Verilerim cihazlar arasında senkronize olmuyor
 
@@ -79,7 +97,7 @@ Uygulamanın ayarlarını açın ve güvenlik bölümünde uygulama kilidini dev
 
 ### Döviz kurları yanlış görünüyor
 
-Milli, tasarım gereği hiçbir ağ isteği göndermediğinden canlı kurları getirmez. Döviz kurları sizin kendinizin girdiği kurlardır, bu yüzden onları istediğiniz zaman ayarlardan güncelleyebilirsiniz.
+Milli canlı kurları getirmez — finansal verileriniz tasarım gereği asla ağ üzerinden gitmez. Döviz kurları sizin kendinizin girdiği kurlardır, bu yüzden onları istediğiniz zaman ayarlardan güncelleyebilirsiniz.
 
 ### Bir hata buldum / bir özellik talebim var
 

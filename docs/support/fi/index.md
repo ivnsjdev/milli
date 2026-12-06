@@ -1,6 +1,6 @@
 # Milli tuki
 
-**Viimeksi päivitetty:** 3. lokakuuta 2026
+**Viimeksi päivitetty:** 6. joulukuuta 2026
 
 Milli on yksityinen, offline-ensimmäinen henkilökohtaisen talouden seurantalaite iPhone:lle ja Apple Watch:lle.
 
@@ -45,7 +45,10 @@ Ostokset hoitaa kokonaan Apple, joten emme voi myöntää hyvityksiä itse. Pyyd
 
 ### Ovatko taloustietoni yksityisiä?
 
-Kyllä. Milli:ssä ei ole palvelinta, analytiikkaa, mainoksia eikä kolmannen osapuolen SDK:ita. Tietosi pysyvät laitteellasi ja – vain jos otat iCloud-synkronoinnin käyttöön – omalla yksityisellä iCloud-tililläsi, jota emme voi käyttää. Katso tarkemmat tiedot [tietosuojakäytännöstä](../../privacy/fi/).
+Kyllä. Milli:ssä ei ole palvelinta, analytiikkaa, mainoksia eikä kolmannen osapuolen SDK:ita. Tietosi pysyvät laitteellasi ja – vain jos otat iCloud-synkronoinnin käyttöön – omalla yksityisellä iCloud-tililläsi, jota emme voi käyttää.
+Ainoa asia, jota Milli kysyy internetistä, on se, onko App Storessa uudempi versio, eikä
+tämä tarkistus sisällä mitään tietojasi. Katso tarkemmat tiedot
+[tietosuojakäytännöstä](../../privacy/fi/).
 
 ### Miten Smart Chat toimii?
 
@@ -54,6 +57,38 @@ Smart Chat antaa sinun kirjata tapahtuman kirjoittamalla sen niin kuin sanoisit 
 ### Milli luokitteli muistiinpanon väärään luokkaan
 
 Napauta viestiä ja valitse oikea luokka. Milli muistaa valintasi ja luokittelee kyseisen sanan samalla tavalla ensi kerralla, joten kertaluonteinen virhe ei jää pysyväksi. Voit tarkastella Milli:n oppimia sanoja ja poistaa minkä tahansa niistä sovelluksen asetuksissa.
+
+### Miten muutan yksittäisen toistuvan maksun summaa?
+
+Joskus lasku on hieman tavallista suurempi tai pienempi. Avaa **Toistuva**-sivu, valitse
+maksuaikataulusta **Maksetut** ja napauta maksua. Napauta veloitusta, jota haluat
+muuttaa, syötä todellisuudessa maksamasi summa ja tallenna.
+
+Vain kyseinen veloitus muuttuu. Toistuva maksu säilyttää tavallisen summansa tulevissa
+veloituksissa, ja sivun loppusummissa käytetään syöttämääsi summaa. Kynäkuvake merkitsee
+jokaisen veloituksen, jota olet muuttanut.
+
+### Asetuksissa lukee, että uusi versio on saatavilla
+
+Milli tarkistaa App Storesta kerran päivässä, onko uudempaa versiota. Kun sellainen on,
+asetuspainikkeeseen ilmestyy pieni piste, ja asetuksissa näkyy banneri, jossa lukee
+"Versio … saatavilla", sekä **Päivitä**-painike, joka avaa App Storen. Piste katoaa, kun
+olet avannut asetukset, ja voit sulkea bannerin sen ×-painikkeesta; sama rivi jää
+näkyviin asetusten alareunan versiotietoihin. Kaikki tämä katoaa itsestään, kun asennat
+päivityksen.
+
+Tarkistus ei lähetä mitään muuta kuin Milli:n oman App Store -tunnuksen — ei mitään
+tietojasi.
+
+### Sain ilmoituksen, jossa pyydetään avaamaan Milli
+
+Jos Milli:n ilmoitukset ovat päällä, se lähettää hienovaraisen muistutuksen, kun et ole
+avannut sovellusta kolmeen päivään, ja toisen seitsemän päivän jälkeen, jotta
+kirjauksesi eivät jää jälkeen. Milli:n avaaminen nollaa molemmat, joten säännöllisessä
+käytössä et koskaan näe niitä. Niissä ei koskaan näy summia eikä saldoja.
+
+Lopettaaksesi ne poista Milli:n ilmoitukset käytöstä iPhonesi kohdassa **Settings →
+Ilmoitukset → Milli**. Se lopettaa myös toistuvien maksujen muistutukset.
 
 ### Tietoni eivät synkronoidu laitteiden välillä
 
@@ -80,7 +115,7 @@ Avaa sovelluksen asetukset ja poista sovelluksen lukitus käytöstä suojausosio
 
 ### Valuuttakurssit näyttävät vääriltä
 
-Milli ei hae reaaliaikaisia hintoja – se ei tee verkkopyyntöjä ollenkaan. Valuuttakurssit ovat ne, jotka annat itse, joten voit päivittää niitä asetuksissa milloin haluat.
+Milli ei hae reaaliaikaisia hintoja – taloustietosi eivät suunnitellusti koskaan kulje verkon kautta. Valuuttakurssit ovat ne, jotka annat itse, joten voit päivittää niitä asetuksissa milloin haluat.
 
 ### Löysin virheen / minulla on ominaisuuspyyntö
 

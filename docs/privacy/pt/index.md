@@ -1,11 +1,11 @@
 # Política de Privacidade do Milli
 
 **Data de vigência:** 1º de agosto de 2026
-**Última atualização:** 3 de outubro de 2026
+**Última atualização:** 6 de dezembro de 2026
 
 ## Resumo
 
-O Milli não coleta seus dados. Não existe servidor do Milli, nem análises (analytics), nem publicidade, nem rastreamento, nem SDKs de terceiros. Tudo o que você insere permanece no seu dispositivo e — somente se você ativar a sincronização do iCloud — na sua própria conta particular do iCloud, à qual não temos acesso.
+O Milli não coleta seus dados. Não existe servidor do Milli, nem análises (analytics), nem publicidade, nem rastreamento, nem SDKs de terceiros. Tudo o que você insere permanece no seu dispositivo e — somente se você ativar a sincronização do iCloud — na sua própria conta particular do iCloud, à qual não temos acesso. A única solicitação de rede que o Milli faz por conta própria é uma verificação junto à App Store da Apple para saber se há uma versão mais recente do aplicativo, e ela não contém nenhum dos seus dados.
 
 ## Quem somos
 
@@ -28,8 +28,9 @@ O Milli é um aplicativo de finanças pessoais. As informações que você inser
 | Configurações e preferências do aplicativo | No seu dispositivo | Não |
 | Palavras que o Milli aprende das suas correções no chat | No seu dispositivo | Não |
 | Transações inseridas no Apple Watch | No seu Apple Watch e depois no iPhone | Não |
+| A versão mais recente do Milli informada pela App Store | No seu dispositivo | Não |
 
-Não coletamos, transmitimos, vendemos, alugamos nem compartilhamos nada disso, porque o aplicativo não tem capacidade de enviar essas informações a lugar nenhum. O Milli não faz solicitações de rede a nenhum servidor operado por nós ou por terceiros.
+Não coletamos, transmitimos, vendemos, alugamos nem compartilhamos nada disso, porque o aplicativo não tem capacidade de enviar essas informações a lugar nenhum. O Milli não faz solicitações de rede a nenhum servidor operado por nós. A única solicitação que ele faz — a verificação de atualizações descrita abaixo — vai para a Apple e não contém nenhum dos seus dados.
 
 ## Smart Chat e inteligência no dispositivo
 
@@ -38,6 +39,15 @@ O **Smart Chat** do Milli permite que você registre uma transação digitando-a
 Tudo isso acontece **no seu dispositivo**. O Milli usa a inteligência no dispositivo da Apple e os recursos de texto no dispositivo integrados ao iOS, com um leitor simples baseado em regras como alternativa quando esses não estão disponíveis. Não há servidor de IA: sua mensagem é lida no dispositivo e nunca é enviada a nós nem a terceiros.
 
 Quando você escolhe ou corrige a categoria de uma nota, o Milli memoriza essa palavra para que a mesma nota se classifique sozinha da próxima vez. Essas associações aprendidas entre palavra e categoria ficam armazenadas somente no seu dispositivo, junto com o restante dos seus dados, e nunca são transmitidas. Você pode consultá-las, e remover qualquer uma delas, no aplicativo. O Milli não usa o que você digita, nem nada mais que você insere, para treinar nenhum modelo de aprendizado de máquina.
+
+## Verificação de atualizações
+
+No máximo uma vez por dia, quando você abre o Milli, o aplicativo pergunta ao serviço público de consulta da App Store da Apple (`itunes.apple.com`) qual versão do Milli está disponível no momento. A solicitação contém apenas o ID do Milli na App Store — nenhuma conta, nenhum identificador do dispositivo e nada do que você inseriu. A resposta da Apple é um número de versão.
+
+Se essa versão for mais recente do que a que você está usando, as configurações do Milli mostram "Versão … disponível" com um link para a App Store, e um pequeno ponto aparece no botão de configurações até você abrir as configurações. O Milli guarda o número de versão informado, e a data da última verificação, somente no seu dispositivo.
+
+Como qualquer conexão com a internet, a solicitação chega à Apple a partir do endereço de rede do seu dispositivo, e a Apple a trata de acordo com a
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Nada sobre a solicitação ou a resposta é enviado para nós. Se o seu dispositivo estiver offline, a verificação simplesmente não acontece e é tentada novamente mais tarde; o restante do aplicativo não é afetado.
 
 ## Sincronização com o iCloud (opcional)
 
@@ -77,6 +87,8 @@ O Milli solicita acesso à câmera ou à biblioteca de fotos apenas quando você
 ## Notificações
 
 Se você ativar lembretes para pagamentos recorrentes, o Milli agenda **notificações locais** no seu dispositivo. Elas são geradas localmente pelo iOS. Nenhum servidor de push está envolvido, e nenhum conteúdo do lembrete sai do seu dispositivo.
+
+Depois que as notificações são permitidas, o Milli também agenda dois lembretes discretos para manter seus registros em dia: um se você ficar três dias sem abrir o aplicativo, e outro depois de sete. Abrir o Milli reinicia os dois, então, se você o usa regularmente, nunca os vê. Eles também são notificações locais, agendadas no seu dispositivo, e não contêm valores, saldos nem outros detalhes financeiros, porque as notificações podem aparecer na sua tela bloqueada. O Milli nunca pede permissão de notificação só para esses lembretes. Você pode desativar todas as notificações do Milli a qualquer momento em **Ajustes → Notificações → Milli** no seu dispositivo.
 
 ## Compras
 

@@ -1,6 +1,6 @@
 # Milli Support
 
-**Sist oppdatert:** 3. oktober 2026
+**Sist oppdatert:** 6. desember 2026
 
 Milli er en privat, offline-først personlig økonomiapp for iPhone og Apple Watch.
 
@@ -44,7 +44,10 @@ Kjøp håndteres utelukkende av Apple, så vi kan ikke selv utstede refusjoner. 
 
 ### Er de økonomiske dataene mine private?
 
-Ja. Milli har ingen server, ingen analyseverktøy, ingen reklame og ingen tredjeparts-SDK-er. Dataene dine forblir på enheten din, og — bare hvis du slår på iCloud-synkronisering — i din egen private iCloud-konto, som vi ikke har tilgang til. Se [personvernerklæringen](../../privacy/nb/) for full informasjon.
+Ja. Milli har ingen server, ingen analyseverktøy, ingen reklame og ingen tredjeparts-SDK-er. Dataene dine forblir på enheten din, og — bare hvis du slår på iCloud-synkronisering — i din egen private iCloud-konto, som vi ikke har tilgang til.
+Det eneste Milli spør internett om, er om det finnes en nyere versjon i App Store, og
+den sjekken inneholder ingen av dataene dine. Se
+[personvernerklæringen](../../privacy/nb/) for full informasjon.
 
 ### Hvordan fungerer Smart Chat?
 
@@ -53,6 +56,37 @@ Smart Chat lar deg registrere en transaksjon ved å skrive den slik du ville sag
 ### Milli la et notat under feil kategori
 
 Trykk på meldingen og velg riktig kategori. Milli husker valget ditt og klassifiserer det ordet på samme måte neste gang, slik at en engangsfeil ikke blir værende. Du kan se gjennom ordene Milli har lært, og fjerne hvilke som helst av dem, i appens innstillinger.
+
+### Hvordan endrer jeg beløpet for én fast betaling?
+
+Noen ganger blir en regning litt høyere eller lavere enn vanlig. Åpne siden **Fast**,
+velg **Betalt** i betalingsplanen, og trykk på betalingen. Trykk på belastningen du vil
+endre, skriv inn beløpet du faktisk betalte, og lagre.
+
+Bare den ene belastningen endres. Den faste betalingen beholder det vanlige beløpet for
+fremtidige belastninger, og sidens summer bruker beløpet du la inn. Et blyantikon
+markerer hver belastning du har justert.
+
+### Innstillingene sier at en ny versjon er tilgjengelig
+
+Milli sjekker App Store én gang om dagen etter en nyere versjon. Når det finnes en,
+vises en liten prikk på innstillingsknappen, og innstillingene viser et banner med
+teksten «Versjon … er tilgjengelig» og en **Oppdater**-knapp som åpner App Store.
+Prikken forsvinner når du har åpnet innstillingene, og du kan lukke banneret med krysset
+(×) på det; den samme linjen blir stående i versjonsinformasjonen nederst i
+innstillingene. Alt dette forsvinner av seg selv når du installerer oppdateringen.
+
+Sjekken sender ikke noe annet enn Millis egen App Store-ID — ingen av dataene dine.
+
+### Jeg fikk et varsel som ba meg åpne Milli
+
+Hvis varsler fra Milli er slått på, sender appen en vennlig påminnelse når du ikke har
+åpnet den på tre dager, og en til etter sju, slik at registreringene dine ikke henger
+etter. Når du åpner Milli, nullstilles begge, så ved jevnlig bruk ser du dem aldri. De
+viser aldri beløp eller saldoer.
+
+For å stoppe dem slår du av varsler for Milli under **Innstillinger → Varslinger →
+Milli** på iPhonen din. Det stopper også påminnelser for faste betalinger.
 
 ### Dataene mine synkroniseres ikke mellom enhetene
 
@@ -79,7 +113,7 @@ Ja. Milli kjører på iPad så vel som iPhone. Den bruker det samme enkle, fokus
 
 ### Vekslingskursene ser feil ut
 
-Milli henter ikke live kurser — den gjør ingen nettverksforespørsler i det hele tatt, med hensikt. Vekslingskursene er de du selv legger inn, så du kan oppdatere dem i innstillingene når du vil.
+Milli henter ikke live kurser — de økonomiske dataene dine går aldri over nettverket, med hensikt. Vekslingskursene er de du selv legger inn, så du kan oppdatere dem i innstillingene når du vil.
 
 ### Jeg har funnet en feil / jeg har et funksjonsønske
 

@@ -1,10 +1,12 @@
 # Milli:n tietosuojakäytäntö
 
-**Voimaan:** 1.8.2026 **Viimeksi päivitetty:** 3.10.2026
+**Voimaan:** 1.8.2026 **Viimeksi päivitetty:** 6.12.2026
 
 ## Lyhyt versio
 
 Milli ei kerää tietojasi. Ei ole Milli-palvelinta, ei analytiikkaa, ei mainontaa, ei seurantaa eikä kolmannen osapuolen SDK:ita. Kaikki kirjoittamasi jää laitteellesi ja – vain jos otat iCloud-synkronoinnin käyttöön – omalla yksityisellä iCloud-tililläsi, jota emme voi käyttää.
+Ainoa verkkopyyntö, jonka Milli tekee omatoimisesti, on tarkistus Applen App Storesta
+sovelluksen uudemman version varalta, eikä se sisällä mitään tietojasi.
 
 ## Keitä me olemme
 
@@ -27,8 +29,11 @@ Milli on henkilökohtaisen talouden sovellus. Syöttämäsi tiedot tallennetaan 
 | Sovellusasetukset ja -asetukset | Laitteessasi | Ei |
 | Sanat, jotka Milli oppii chat-korjauksistasi | Laitteessasi | Ei |
 | Tapahtumat, jotka syötät Apple Watch | Laitteessa Apple Watch ja sitten iPhone | Ei |
+| Uusin Milli-versio, jonka App Store ilmoitti | Laitteessasi | Ei |
 
-Emme kerää, lähetä, myy, vuokraa tai jaa sitä, koska sovellus ei pysty lähettämään sitä minnekään. Milli ei tee verkkopyyntöjä millekään meidän tai kolmannen osapuolen ylläpitämille palvelimille.
+Emme kerää, lähetä, myy, vuokraa tai jaa sitä, koska sovellus ei pysty lähettämään sitä minnekään. Milli ei tee verkkopyyntöjä millekään meidän ylläpitämällemme palvelimelle.
+Ainoa pyyntö, jonka se ylipäätään tekee — alla kuvattu päivitysten tarkistus — menee
+Applelle eikä sisällä mitään tietojasi.
 
 ## Smart Chat ja laitteella toimiva älykkyys
 
@@ -37,6 +42,25 @@ Milli:n **Smart Chat** antaa sinun kirjata tapahtuman kirjoittamalla sen tavalli
 Kaikki tämä tapahtuu **laitteellasi**. Milli käyttää Applen laitteella toimivaa älykkyyttä ja iOS:ään sisäänrakennettuja laitteella toimivia tekstitoimintoja, ja varajärjestelmänä yksinkertaista sääntöpohjaista lukijaa, kun ne eivät ole käytettävissä. Tekoälypalvelinta ei ole: viestisi luetaan laitteella, eikä sitä koskaan lähetetä meille tai millekään kolmannelle osapuolelle.
 
 Kun valitset tai korjaat muistiinpanon luokan, Milli muistaa kyseisen sanan, jotta sama muistiinpano luokittelee itsensä ensi kerralla. Nämä opitut sanan ja luokan väliset yhteydet tallennetaan vain laitteellesi, muiden tietojesi rinnalle, eikä niitä koskaan lähetetä. Voit tarkastella niitä ja poistaa minkä tahansa niistä sovelluksessa. Milli ei käytä kirjoittamaasi tai mitään muuta syöttämääsi minkään koneoppimismallin kouluttamiseen.
+
+## Päivitysten tarkistaminen
+
+Enintään kerran päivässä, kun avaat Milli:n, sovellus kysyy Applen julkiselta App Store
+-hakupalvelulta (`itunes.apple.com`), mikä Milli:n versio on tällä hetkellä saatavilla.
+Pyyntö sisältää vain Milli:n oman App Store -tunnuksen — ei tiliä, ei laitetunnistetta
+eikä mitään syöttämääsi. Applen vastaus on versionumero.
+
+Jos kyseinen versio on uudempi kuin käyttämäsi versio, Milli:n asetuksissa näkyy "Versio
+… saatavilla" ja linkki App Storeen, ja asetuspainikkeeseen ilmestyy pieni piste, kunnes
+avaat asetukset. Milli tallentaa saamansa versionumeron ja viimeisimmän tarkistuksen
+päivämäärän vain laitteellesi.
+
+Kuten mikä tahansa internetyhteys, pyyntö saapuu Applelle laitteesi verkko-osoitteesta,
+ja Apple käsittelee sitä asiakirjan [Applen
+tietosuojakäytäntö](https://www.apple.com/legal/privacy/) mukaisesti. Mitään pyynnöstä
+tai sen vastauksesta ei lähetetä meille. Jos laitteesi ei ole yhteydessä verkkoon,
+tarkistusta ei yksinkertaisesti tehdä, ja sitä yritetään myöhemmin uudelleen; se ei
+vaikuta sovelluksen muuhun toimintaan.
 
 ## iCloud synkronointi (valinnainen)
 
@@ -78,6 +102,16 @@ Milli pyytää pääsyä kameraan tai valokuvakirjastoon vain, kun valitset prof
 ## Ilmoitukset
 
 Jos otat muistutukset käyttöön toistuvista maksuista, Milli ajoittaa **paikalliset ilmoitukset** laitteellesi. iOS luo ne laitteessa. Push-palvelinta ei ole mukana, eikä muistutussisältöä poistu laitteestasi.
+
+Kun ilmoitukset on sallittu, Milli ajoittaa myös kaksi hienovaraista muistutusta, jotta
+kirjauksesi pysyvät ajan tasalla: yhden, jos et ole avannut sovellusta kolmeen päivään,
+ja toisen seitsemän päivän jälkeen. Milli:n avaaminen nollaa molemmat, joten jos käytät
+sitä säännöllisesti, et koskaan näe niitä. Nekin ovat paikallisia ilmoituksia, jotka
+ajoitetaan laitteellasi, eivätkä ne sisällä summia, saldoja tai muita taloudellisia
+tietoja, koska ilmoitukset voivat näkyä lukitusnäytölläsi. Milli ei koskaan pyydä
+ilmoituslupaa pelkästään näitä muistutuksia varten. Voit poistaa kaikki Milli:n
+ilmoitukset käytöstä milloin tahansa laitteesi kohdassa **Settings → Ilmoitukset →
+Milli**.
 
 ## Ostokset
 

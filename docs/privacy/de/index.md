@@ -1,7 +1,7 @@
 # Datenschutzerklärung für Milli
 
 **Wirksam ab:** 1. August 2026
-**Zuletzt aktualisiert:** 3. Oktober 2026
+**Zuletzt aktualisiert:** 6. Dezember 2026
 
 ## Kurzfassung
 
@@ -9,7 +9,9 @@ Milli erfasst keine deiner Daten. Es gibt keinen Milli-Server, keine
 Analyse-Tools, keine Werbung, kein Tracking und keine SDKs von Drittanbietern.
 Alles, was du eingibst, bleibt auf deinem Gerät und – nur wenn du die
 iCloud-Synchronisierung aktivierst – in deinem eigenen privaten
-iCloud-Account, auf den wir keinen Zugriff haben.
+iCloud-Account, auf den wir keinen Zugriff haben. Die einzige Netzwerkanfrage, die
+Milli von sich aus stellt, ist eine Abfrage beim App Store von Apple, ob es eine
+neuere Version der App gibt, und sie enthält keine deiner Daten.
 
 ## Wer wir sind
 
@@ -35,11 +37,13 @@ gespeichert. Wir erhalten sie nie.
 | App-Einstellungen und Präferenzen | Auf deinem Gerät | Nein |
 | Wörter, die Milli aus deinen Chat-Korrekturen lernt | Auf deinem Gerät | Nein |
 | Transaktionen, die du auf der Apple Watch eingibst | Auf deiner Apple Watch, dann auf deinem iPhone | Nein |
+| Die neueste Milli-Version, die der App Store gemeldet hat | Auf deinem Gerät | Nein |
 
 Wir erfassen, übertragen, verkaufen, vermieten oder teilen nichts davon, da
 die App keine Möglichkeit hat, diese Daten irgendwohin zu senden. Milli
-stellt keine Netzwerkanfragen an einen Server, der von uns oder von Dritten
-betrieben wird.
+stellt keine Netzwerkanfragen an einen Server, der von uns betrieben wird. Die
+einzige Anfrage, die sie überhaupt stellt – die unten beschriebene
+Update-Prüfung –, geht an Apple und enthält keine deiner Daten.
 
 ## Smart Chat und Intelligenz auf dem Gerät
 
@@ -62,6 +66,27 @@ Daten, und werden niemals übertragen. Du kannst sie in der App einsehen und
 jede davon entfernen. Milli verwendet weder das, was du tippst, noch
 irgendetwas anderes, das du eingibst, um ein Machine-Learning-Modell zu
 trainieren.
+
+## Suche nach Updates
+
+Höchstens einmal am Tag, wenn du Milli öffnest, fragt die App den öffentlichen
+Suchdienst des App Store von Apple (`itunes.apple.com`), welche Version von Milli
+derzeit verfügbar ist. Die Anfrage enthält nur Millis eigene App-Store-ID – kein
+Konto, keine Gerätekennung und nichts, was du eingegeben hast. Apples Antwort ist
+eine Versionsnummer.
+
+Ist diese Version neuer als die, die du verwendest, zeigen Millis Einstellungen
+"Version … verfügbar" mit einem Link zum App Store an, und auf der Schaltfläche
+für die Einstellungen erscheint ein kleiner Punkt, bis du die Einstellungen
+öffnest. Milli speichert die mitgeteilte Versionsnummer und das Datum der letzten
+Prüfung ausschließlich auf deinem Gerät.
+
+Wie jede Verbindung mit dem Internet erreicht die Anfrage Apple von der
+Netzwerkadresse deines Geräts aus, und Apple verarbeitet sie gemäß der
+[Apple Privacy Policy](https://www.apple.com/legal/privacy/). Nichts über die
+Anfrage oder ihre Antwort wird an uns gesendet. Ist dein Gerät offline, findet die
+Prüfung einfach nicht statt und wird später erneut versucht; der Rest der App ist
+davon nicht betroffen.
 
 ## iCloud-Synchronisierung (optional)
 
@@ -150,6 +175,17 @@ Wenn du Erinnerungen für wiederkehrende Zahlungen aktivierst, plant Milli
 **lokale Benachrichtigungen** auf deinem Gerät. Diese werden auf dem Gerät
 selbst von iOS erzeugt. Es ist kein Push-Server beteiligt, und kein
 Erinnerungsinhalt verlässt dein Gerät.
+
+Sobald Benachrichtigungen erlaubt sind, plant Milli außerdem zwei dezente
+Erinnerungen, damit deine Aufzeichnungen auf dem neuesten Stand bleiben: eine,
+wenn du die App drei Tage lang nicht geöffnet hast, und eine nach sieben. Das
+Öffnen von Milli setzt beide zurück, sodass du sie bei regelmäßiger Nutzung nie
+siehst. Auch sie sind lokale Benachrichtigungen, die auf deinem Gerät geplant
+werden, und sie enthalten keine Beträge, Kontostände oder sonstigen
+Finanzdetails, da Benachrichtigungen auf deinem Sperrbildschirm erscheinen
+können. Milli fragt nie nur für diese Erinnerungen nach der Erlaubnis für
+Benachrichtigungen. Du kannst alle Benachrichtigungen von Milli jederzeit unter
+**Einstellungen → Mitteilungen → Milli** auf deinem Gerät ausschalten.
 
 ## Käufe
 

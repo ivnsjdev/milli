@@ -1,10 +1,13 @@
 # Chính sách quyền riêng tư cho Milli
 
-**Ngày có hiệu lực:** Ngày 1 tháng 8 năm 2026 **Cập nhật lần cuối:** Ngày 3 tháng 10 năm 2026
+**Ngày có hiệu lực:** Ngày 1 tháng 8 năm 2026 **Cập nhật lần cuối:** Ngày 6 tháng 12 năm 2026
 
 ## Bản rút gọn
 
 Milli không thu thập dữ liệu của bạn. Không có máy chủ Milli, không có phân tích, không quảng cáo, không theo dõi và không có SDK của bên thứ ba. Mọi thứ bạn nhập vẫn ở trên thiết bị của bạn và — chỉ khi bạn bật đồng bộ hóa iCloud — trong tài khoản iCloud riêng tư của bạn mà chúng tôi không thể truy cập.
+Yêu cầu mạng duy nhất mà Milli tự thực hiện là kiểm tra với App Store của Apple xem
+có phiên bản mới hơn của ứng dụng hay không, và yêu cầu này không chứa bất kỳ dữ
+liệu nào của bạn.
 
 ## Chúng tôi là ai
 
@@ -27,8 +30,12 @@ Milli là ứng dụng tài chính cá nhân. Thông tin bạn nhập được l
 | Cài đặt và tùy chọn ứng dụng | Trên thiết bị của bạn | Không |
 | Các từ Milli học được từ chỉnh sửa trò chuyện của bạn | Trên thiết bị của bạn | Không |
 | Giao dịch bạn nhập trên Apple Watch | Trên Apple Watch của bạn, sau đó trên iPhone | Không |
+| Phiên bản Milli mới nhất mà App Store báo cáo | Trên thiết bị của bạn | Không |
 
-Chúng tôi không thu thập, truyền tải, bán, thuê hoặc chia sẻ bất kỳ nội dung nào vì ứng dụng không có khả năng gửi nó đi bất cứ đâu. Milli không đưa ra yêu cầu mạng nào tới bất kỳ máy chủ nào do chúng tôi hoặc bất kỳ bên thứ ba nào vận hành.
+Chúng tôi không thu thập, truyền tải, bán, thuê hoặc chia sẻ bất kỳ nội dung nào vì ứng dụng không có khả năng gửi nó đi bất cứ đâu.
+Milli không đưa ra yêu cầu mạng nào tới bất kỳ máy chủ nào do chúng tôi vận hành.
+Yêu cầu duy nhất mà ứng dụng thực hiện — việc kiểm tra cập nhật được mô tả bên
+dưới — được gửi đến Apple và không chứa bất kỳ dữ liệu nào của bạn.
 
 ## Smart Chat và trí tuệ trên thiết bị
 
@@ -37,6 +44,26 @@ Chúng tôi không thu thập, truyền tải, bán, thuê hoặc chia sẻ bấ
 Tất cả những điều này diễn ra **trên thiết bị của bạn**. Milli sử dụng trí tuệ trên thiết bị của Apple và các tính năng văn bản trên thiết bị được tích hợp sẵn trong iOS, cùng với một trình đọc dựa trên quy tắc đơn giản làm phương án dự phòng khi những tính năng đó không khả dụng. Không có máy chủ AI nào: tin nhắn của bạn được đọc trên thiết bị và không bao giờ được gửi cho chúng tôi hay bất kỳ bên thứ ba nào.
 
 Khi bạn chọn hoặc sửa danh mục cho một ghi chú, Milli ghi nhớ từ đó để lần sau ghi chú tương tự tự phân loại chính nó. Các liên kết từ-đến-danh-mục đã học này chỉ được lưu trữ trên thiết bị của bạn, cùng với phần dữ liệu còn lại của bạn, và không bao giờ được truyền đi. Bạn có thể xem lại chúng và xóa bất kỳ liên kết nào trong ứng dụng. Milli không sử dụng những gì bạn nhập, hay bất kỳ thứ gì khác bạn nhập vào, để đào tạo bất kỳ mô hình học máy nào.
+
+## Kiểm tra cập nhật
+
+Tối đa một lần mỗi ngày, khi bạn mở Milli, ứng dụng sẽ hỏi dịch vụ tra cứu App Store
+công khai của Apple (`itunes.apple.com`) phiên bản Milli nào hiện đang được cung
+cấp. Yêu cầu chỉ chứa ID App Store của chính Milli — không có tài khoản, không có mã
+định danh thiết bị và không có bất kỳ thứ gì bạn đã nhập. Phản hồi của Apple là một
+số phiên bản.
+
+Nếu phiên bản đó mới hơn phiên bản bạn đang dùng, cài đặt của Milli sẽ hiển thị
+"Đã có phiên bản …" kèm liên kết tới App Store, và một chấm nhỏ xuất hiện trên nút
+cài đặt cho đến khi bạn mở cài đặt. Milli chỉ lưu trữ số phiên bản mà nó được cho
+biết, cùng ngày kiểm tra gần nhất, trên thiết bị của bạn.
+
+Giống như mọi kết nối internet, yêu cầu này đến Apple từ địa chỉ mạng của thiết bị
+của bạn, và Apple xử lý nó theo
+[Chính sách quyền riêng tư của Apple](https://www.apple.com/legal/privacy/). Không
+có thông tin nào về yêu cầu hoặc câu trả lời của nó được gửi cho chúng tôi. Nếu
+thiết bị của bạn ngoại tuyến, việc kiểm tra đơn giản là không diễn ra và sẽ được thử
+lại sau; phần còn lại của ứng dụng không bị ảnh hưởng.
 
 ## Đồng bộ hóa iCloud (tùy chọn)
 
@@ -78,6 +105,16 @@ Milli chỉ yêu cầu quyền truy cập vào máy ảnh hoặc thư viện ả
 ## Thông báo
 
 Nếu bạn bật lời nhắc thanh toán định kỳ, Milli sẽ lên lịch **thông báo cục bộ** trên thiết bị của bạn. Chúng được tạo trên thiết bị bởi iOS. Không có máy chủ đẩy nào tham gia và không có nội dung nhắc nhở nào rời khỏi thiết bị của bạn.
+
+Khi thông báo đã được cho phép, Milli cũng lên lịch hai lời nhắc nhẹ nhàng để giúp
+ghi chép của bạn luôn được cập nhật: một lời nhắc nếu bạn chưa mở ứng dụng trong ba
+ngày, và một lời nhắc sau bảy ngày. Mở Milli sẽ đặt lại cả hai, nên nếu bạn dùng
+thường xuyên, bạn sẽ không bao giờ thấy chúng. Đây cũng là các thông báo cục bộ,
+được lên lịch trên thiết bị của bạn, và chúng không chứa số tiền, số dư hay bất kỳ
+chi tiết tài chính nào khác, vì thông báo có thể xuất hiện trên màn hình khóa của
+bạn. Milli không bao giờ xin quyền thông báo chỉ để gửi những lời nhắc này. Bạn có
+thể tắt tất cả thông báo của Milli bất cứ lúc nào trong
+**Cài đặt → Thông báo → Milli** trên thiết bị của bạn.
 
 ## Mua hàng
 

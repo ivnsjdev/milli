@@ -1,6 +1,6 @@
 # Suporte do Milli
 
-**Última atualização:** 3 de outubro de 2026
+**Última atualização:** 6 de dezembro de 2026
 
 O Milli é um controle financeiro pessoal privado e feito para funcionar offline em primeiro lugar, para iPhone e Apple Watch.
 
@@ -44,7 +44,7 @@ As compras são administradas inteiramente pela Apple, então não podemos emiti
 
 ### Meus dados financeiros são privados?
 
-Sim. O Milli não tem servidor, análises (analytics), anúncios nem SDKs de terceiros. Seus dados permanecem no seu dispositivo e — somente se você ativar a sincronização do iCloud — na sua própria conta particular do iCloud, à qual não temos acesso. Veja todos os detalhes na
+Sim. O Milli não tem servidor, análises (analytics), anúncios nem SDKs de terceiros. Seus dados permanecem no seu dispositivo e — somente se você ativar a sincronização do iCloud — na sua própria conta particular do iCloud, à qual não temos acesso. A única coisa que o Milli pergunta à internet é se há uma versão mais recente na App Store, e essa verificação não contém nenhum dos seus dados. Veja todos os detalhes na
 [Política de Privacidade](../../privacy/pt/).
 
 ### Como funciona o Smart Chat?
@@ -54,6 +54,24 @@ O Smart Chat permite que você registre uma transação digitando-a do jeito que
 ### O Milli classificou uma nota na categoria errada
 
 Toque na mensagem e escolha a categoria certa. O Milli memoriza sua escolha e classifica essa palavra da mesma forma na próxima vez, então um erro pontual não permanece. Você pode consultar as palavras que o Milli aprendeu, e remover qualquer uma delas, nas configurações do aplicativo.
+
+### Como altero o valor de um único pagamento recorrente?
+
+Às vezes uma conta vem um pouco mais alta ou mais baixa do que o normal. Abra a página **Recorrente**, escolha **Pago** no cronograma de pagamentos e toque no pagamento. Toque na cobrança que você quer alterar, insira o valor que você realmente pagou e salve.
+
+Só essa cobrança muda. O pagamento recorrente mantém seu valor habitual para as próximas cobranças, e os totais da página usam o valor que você inseriu. Um ícone de lápis marca qualquer cobrança que você tenha ajustado.
+
+### As configurações dizem que há uma nova versão disponível
+
+O Milli verifica uma vez por dia se há uma versão mais recente na App Store. Quando há, um pequeno ponto aparece no botão de configurações, e as configurações mostram um banner com o texto "Versão … disponível" e um botão **Atualizar** que abre a App Store. O ponto some assim que você abre as configurações, e você pode fechar o banner no seu ×; a mesma linha continua nas informações de versão, na parte de baixo das configurações. Tudo isso desaparece sozinho assim que você instala a atualização.
+
+A verificação não envia nada além do ID do Milli na App Store — nenhum dos seus dados.
+
+### Recebi uma notificação pedindo para abrir o Milli
+
+Se as notificações do Milli estiverem ativadas, ele envia um lembrete discreto quando você fica três dias sem abrir o aplicativo, e outro depois de sete, para que seus registros não fiquem atrasados. Abrir o Milli reinicia os dois, então, usando-o regularmente, você nunca os vê. Eles nunca mostram valores ou saldos.
+
+Para interrompê-los, desative as notificações do Milli em **Ajustes → Notificações → Milli** no seu iPhone. Isso também interrompe os lembretes de pagamentos recorrentes.
 
 ### Meus dados não estão sincronizando entre os dispositivos
 
@@ -80,7 +98,7 @@ Abra as configurações do aplicativo e desative o bloqueio do aplicativo na se�
 
 ### As taxas de câmbio parecem erradas
 
-O Milli não busca cotações em tempo real — por design, ele não faz nenhuma solicitação de rede. As taxas de câmbio são as que você mesmo insere, então você pode atualizá-las nas configurações sempre que quiser.
+O Milli não busca cotações em tempo real — por design, seus dados financeiros nunca passam pela rede. As taxas de câmbio são as que você mesmo insere, então você pode atualizá-las nas configurações sempre que quiser.
 
 ### Encontrei um bug / tenho uma sugestão de recurso
 

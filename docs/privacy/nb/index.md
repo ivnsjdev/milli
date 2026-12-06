@@ -1,11 +1,13 @@
 # Personvernerklæring for Milli
 
 **Ikrafttredelsesdato:** 1. august 2026
-**Sist oppdatert:** 3. oktober 2026
+**Sist oppdatert:** 6. desember 2026
 
 ## Kortversjonen
 
 Milli samler ikke inn dataene dine. Det finnes ingen Milli-server, ingen analyseverktøy, ingen reklame, ingen sporing og ingen tredjeparts-SDK-er. Alt du legger inn, forblir på enheten din, og — bare hvis du slår på iCloud-synkronisering — i din egen private iCloud-konto, som vi ikke har tilgang til.
+Den eneste nettverksforespørselen Milli gjør på egen hånd, er en sjekk hos Apples App
+Store etter en nyere versjon av appen, og den inneholder ingen av dataene dine.
 
 ## Hvem vi er
 
@@ -28,8 +30,11 @@ Milli er en personlig økonomiapp. Informasjonen du legger inn, lagres på enhet
 | Appinnstillinger og preferanser | På enheten din | Nei |
 | Ord Milli lærer av rettelsene dine i chatten | På enheten din | Nei |
 | Transaksjoner du legger inn på Apple Watch | På Apple Watch, deretter på iPhonen din | Nei |
+| Den nyeste Milli-versjonen App Store rapporterte | På enheten din | Nei |
 
-Vi samler ikke inn, overfører, selger, leier ut eller deler noe av dette, fordi appen ikke har noen mulighet til å sende det noe sted. Milli gjør ingen nettverksforespørsler til noen server driftet av oss eller av tredjeparter.
+Vi samler ikke inn, overfører, selger, leier ut eller deler noe av dette, fordi appen ikke har noen mulighet til å sende det noe sted. Milli gjør ingen nettverksforespørsler til noen server driftet av oss.
+Den ene forespørselen den gjør i det hele tatt — oppdateringssjekken som er beskrevet
+nedenfor — går til Apple og inneholder ingen av dataene dine.
 
 ## Smart Chat og intelligens på enheten
 
@@ -38,6 +43,25 @@ Millis **Smart Chat** lar deg registrere en transaksjon ved å skrive den på va
 Alt dette skjer **på enheten din**. Milli bruker Apples intelligens på enheten og tekstfunksjonene på enheten som er innebygd i iOS, med en enkel regelbasert leser som reserve når disse ikke er tilgjengelige. Det finnes ingen AI-server: meldingen din leses på enheten og sendes aldri til oss eller til noen tredjepart.
 
 Når du velger eller korrigerer kategorien for et notat, husker Milli det ordet slik at det samme notatet klassifiserer seg selv neste gang. Disse innlærte koblingene mellom ord og kategori lagres kun på enheten din, sammen med resten av dataene dine, og overføres aldri. Du kan se gjennom dem, og fjerne hvilke som helst av dem, i appen. Milli bruker ikke det du skriver, eller noe annet du legger inn, til å trene opp noen maskinlæringsmodell.
+
+## Sjekk etter oppdateringer
+
+Høyst én gang om dagen, når du åpner Milli, spør appen Apples offentlige
+oppslagstjeneste for App Store (`itunes.apple.com`) hvilken versjon av Milli som er
+tilgjengelig nå. Forespørselen inneholder bare Millis egen App Store-ID — ingen konto,
+ingen enhetsidentifikator og ingenting du har lagt inn. Apples svar er et
+versjonsnummer.
+
+Hvis den versjonen er nyere enn den du bruker, viser Millis innstillinger «Versjon … er
+tilgjengelig» med en lenke til App Store, og en liten prikk vises på innstillingsknappen
+til du åpner innstillingene. Milli lagrer versjonsnummeret den fikk oppgitt, og datoen
+for den siste sjekken, kun på enheten din.
+
+Som enhver tilkobling til internett når forespørselen Apple fra nettverksadressen til
+enheten din, og Apple behandler den i henhold til [Apple Privacy
+Policy](https://www.apple.com/legal/privacy/). Ingenting om forespørselen eller svaret
+på den sendes til oss. Hvis enheten din er frakoblet, skjer sjekken rett og slett ikke
+og prøves igjen senere; resten av appen påvirkes ikke.
 
 ## iCloud-synkronisering (valgfritt)
 
@@ -76,6 +100,15 @@ Milli ber om tilgang til kamera eller bildebibliotek bare når du velger å angi
 ## Varsler
 
 Hvis du slår på påminnelser for faste betalinger, planlegger Milli **lokale varsler** på enheten din. Disse genereres på enheten av iOS. Ingen push-server er involvert, og intet påminnelsesinnhold forlater enheten din.
+
+Når varsler er tillatt, planlegger Milli også to vennlige påminnelser som hjelper deg å
+holde registreringene dine oppdatert: én hvis du ikke har åpnet appen på tre dager, og
+én etter sju. Når du åpner Milli, nullstilles begge, så hvis du bruker appen jevnlig,
+ser du dem aldri. Også disse er lokale varsler, planlagt på enheten din, og de
+inneholder ingen beløp, saldoer eller andre økonomiske detaljer, fordi varsler kan vises
+på låseskjermen. Milli ber aldri om tillatelse til varsler bare for disse påminnelsene.
+Du kan når som helst slå av alle varsler fra Milli under **Innstillinger → Varslinger →
+Milli** på enheten din.
 
 ## Kjøp
 

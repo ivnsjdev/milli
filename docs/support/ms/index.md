@@ -1,6 +1,6 @@
 # Sokongan Milli
 
-**Kemas kini terakhir:** 3 Oktober 2026
+**Kemas kini terakhir:** 6 Disember 2026
 
 Milli ialah penjejak kewangan peribadi yang persendirian dan luar talian
 sepenuhnya, untuk iPhone dan Apple Watch.
@@ -62,7 +62,9 @@ mengeluarkan bayaran balik sendiri. Mohon satu di
 Ya. Milli tidak mempunyai pelayan, analitik, iklan, atau SDK pihak ketiga.
 Data anda kekal pada peranti anda, dan — hanya jika anda mengaktifkan
 penyegerakan iCloud — dalam akaun iCloud peribadi anda sendiri, yang tidak
-dapat kami akses. Lihat
+dapat kami akses. Satu-satunya perkara yang ditanya oleh Milli kepada internet
+ialah sama ada versi yang lebih baharu tersedia di App Store, dan semakan itu
+tidak membawa sebarang data anda. Lihat
 [Dasar Privasi](../../privacy/ms/) untuk butiran lengkap.
 
 ### Bagaimana Smart Chat berfungsi?
@@ -82,6 +84,42 @@ pilihan anda dan memfailkan perkataan itu dengan cara yang sama pada
 kali berikutnya, jadi kesilapan sekali-sekala tidak kekal. Anda boleh
 menyemak perkataan yang telah dipelajari Milli, dan mengeluarkan
 mana-mana daripadanya, dalam tetapan aplikasi.
+
+### Bagaimanakah cara menukar jumlah satu pembayaran berulang?
+
+Kadangkala bil datang sedikit lebih tinggi atau lebih rendah daripada biasa.
+Buka halaman **Berulang**, pilih **Dibayar** dalam jadual pembayaran, dan ketik
+pembayaran itu. Ketik caj yang ingin anda ubah, masukkan jumlah yang sebenarnya
+anda bayar, dan simpan.
+
+Hanya caj itu yang berubah. Pembayaran berulang mengekalkan jumlah biasanya
+untuk caj akan datang, dan jumlah keseluruhan halaman menggunakan jumlah yang
+anda masukkan. Ikon pensel menandakan mana-mana caj yang telah anda laraskan.
+
+### Tetapan menyatakan versi baharu tersedia
+
+Milli menyemak App Store sekali sehari untuk versi yang lebih baharu. Apabila
+ada, satu titik kecil muncul pada butang tetapan, dan tetapan menunjukkan
+sepanduk yang berbunyi "Versi … tersedia" dengan butang **Kemas kini** yang
+membuka App Store. Titik itu hilang sebaik sahaja anda membuka tetapan, dan anda
+boleh menutup sepanduk itu dengan ×-nya; baris yang sama kekal dalam maklumat
+versi di bahagian bawah tetapan. Semuanya hilang dengan sendirinya sebaik sahaja
+anda memasang kemas kini.
+
+Semakan itu tidak menghantar apa-apa selain ID App Store Milli sendiri — tiada
+sebarang data anda.
+
+### Saya menerima pemberitahuan yang meminta saya membuka Milli
+
+Jika pemberitahuan Milli dihidupkan, ia menghantar peringatan lembut apabila
+anda tidak membuka aplikasi selama tiga hari, dan satu lagi selepas tujuh hari,
+supaya rekod anda tidak ketinggalan. Membuka Milli menetapkan semula
+kedua-duanya, jadi dengan penggunaan yang kerap, anda tidak akan melihatnya.
+Peringatan ini tidak pernah menunjukkan jumlah atau baki.
+
+Untuk menghentikannya, matikan pemberitahuan untuk Milli dalam **Tetapan →
+Pemberitahuan → Milli** pada iPhone anda. Ini juga menghentikan peringatan untuk
+pembayaran berulang.
 
 ### Data saya tidak disegerakkan antara peranti
 
@@ -117,8 +155,8 @@ perubahan berkuat kuasa.
 
 ### Kadar pertukaran kelihatan salah
 
-Milli tidak mendapatkan kadar masa nyata — ia tidak membuat sebarang
-permintaan rangkaian sama sekali, mengikut reka bentuk. Kadar pertukaran
+Milli tidak mendapatkan kadar masa nyata — data kewangan anda tidak pernah
+melalui rangkaian, mengikut reka bentuk. Kadar pertukaran
 adalah yang anda masukkan sendiri, jadi anda boleh mengemas kininya dalam
 tetapan bila-bila masa anda mahu.
 
